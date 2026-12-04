@@ -16,6 +16,7 @@ theme:
   font: false
   features:
     - navigation.sections
+    - navigation.prune
     - navigation.indexes
     - navigation.top
     - navigation.footer
@@ -101,10 +102,10 @@ nav:
     - "第 11 章 下游任务微调": 02-vlm/15.md
     - "第 12 章 轻量化": 02-vlm/16.md
     - "附录":
-      - "附录": 02-vlm/17.md
-    - "幻觉": 02-vlm/18.md
-    - "统一多模态模型": 02-vlm/19.md
-    - "现代VLM": 02-vlm/20.md
+      - "导读": 02-vlm/17.md
+      - "幻觉": 02-vlm/18.md
+      - "统一多模态模型": 02-vlm/19.md
+      - "现代VLM": 02-vlm/20.md
   - "第三册 · 视觉生成":
     - 03-generation/index.md
     - "序章 案例：视觉生成": 03-generation/01.md

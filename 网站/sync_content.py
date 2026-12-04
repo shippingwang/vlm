@@ -434,13 +434,13 @@ def build_nav_yaml() -> str:
             if is_appendix and not appendix_open:
                 lines.append('    - "附录":')
                 appendix_open = True
-            if appendix_open and is_appendix:
+            if appendix_open:
+                # 附录之后的页面一律挂在「附录」下；导读标题若也叫「附录」则显示为「导读」
+                nav_label = "导读" if page_title == "附录" else page_title
                 lines.append(
-                    f'      - "{page_title}": {directory}/{page.name}'
+                    f'      - "{nav_label}": {directory}/{page.name}'
                 )
             else:
-                if appendix_open and not is_appendix:
-                    appendix_open = False
                 lines.append(f'    - "{page_title}": {directory}/{page.name}')
     return "\n".join(lines) + "\n"
 
