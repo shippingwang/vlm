@@ -86,8 +86,8 @@
       {% endif %}
     {% endif %}
     {% if "navigation.prune" in features %}
-      {#- 未激活的一级册（第二册/第三册）整棵剪掉，只留一条入口，避免多册目录叠在一起 -#}
-      {% if not nav_item.active and (level == 1 or not is_section) %}
+      {#- 只剪未激活的一级册；附录等二级分组绝不能 prune，否则侧栏会丢附录 -#}
+      {% if level == 1 and not nav_item.active %}
         {% set class = class ~ " md-nav__item--pruned" %}
         {% set is_pruned = true %}
       {% endif %}
