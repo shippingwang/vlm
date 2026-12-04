@@ -230,6 +230,8 @@ def resolve_manuscript(source_dir: Path, relative_path: str) -> Path:
         m = re.match(r"(第.+?部分)", rel.parts[0])
         if m:
             part_key = m.group(1)
+        elif rel.parts[0].startswith("附录"):
+            part_key = "附录"
 
     def _prefer_part(paths: List[Path]) -> List[Path]:
         if not part_key or not paths:
@@ -242,7 +244,8 @@ def resolve_manuscript(source_dir: Path, relative_path: str) -> Path:
                 for part in p.relative_to(source_dir).parts
             )
         ]
-        return prefer or paths
+        # 有部分前缀时绝不回落到其他部分的同名导读，避免静默串稿
+        return prefer
 
     def _finish(candidates: List[Path]) -> Optional[Path]:
         candidates = _prefer_part(candidates)
