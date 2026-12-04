@@ -134,7 +134,9 @@
           </ul>
         </nav>
       {% else %}
-        {{ render_pruned(nav_item) }}
+        {% if level != 1 %}
+          {{ render_pruned(nav_item) }}
+        {% endif %}
       {% endif %}
     </li>
   {% elif nav_item == page %}

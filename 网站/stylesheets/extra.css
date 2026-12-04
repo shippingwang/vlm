@@ -55,6 +55,11 @@
 
 .md-tabs { display: none; }
 
+/* 未激活的册被 prune 后不占侧栏，避免底部残留「第三册 · …」 */
+.md-nav__item--pruned {
+  display: none;
+}
+
 .md-header {
   background: #ffffff;
   color: var(--ink);
