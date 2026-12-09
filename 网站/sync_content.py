@@ -163,9 +163,13 @@ def split_h1(markdown):
     return sections
 
 
-def front_matter(title):
+def front_matter(title, nav_group: Optional[str] = None):
     safe = title.replace('"', '\\"')
-    return f'---\ntitle: "{safe}"\n---\n\n'
+    lines = ["---", f'title: "{safe}"']
+    if nav_group:
+        lines.append(f'nav_group: "{nav_group}"')
+    lines.append("---\n\n")
+    return "\n".join(lines)
 
 
 def write_text(path, text, written, changed):
@@ -370,13 +374,21 @@ def write_book(book, written, changed):
             )
             continue
 
+        # 源路径在「附录/」下时，侧栏必须挂到「附录」分组；
+        # 标题不一定带「附录」前缀（第二册幻觉/现代VLM 等）。
+        nav_group = None
+        if Path(relative_path).parts and Path(relative_path).parts[0].startswith(
+            "附录"
+        ):
+            nav_group = "附录"
+
         for title, section in split_h1(text):
             page_number += 1
             filename = f"{page_number:02d}.md"
             kept_names.add(filename)
             write_text(
                 output_dir / filename,
-                front_matter(title) + section,
+                front_matter(title, nav_group=nav_group) + section,
                 written,
                 changed,
             )
@@ -406,15 +418,31 @@ def prune_orphans(written, changed):
             path.rmdir()
 
 
-def _page_nav_title(path: Path) -> str:
+def _page_front_matter(path: Path) -> dict:
     text = path.read_text(encoding="utf-8")
-    m = re.search(r'(?m)^title:\s*"(.*)"\s*$', text)
+    meta: dict = {}
+    m = re.search(r"(?s)^---\n(.*?)\n---\n", text)
     if m:
-        return m.group(1).strip()
-    m = re.search(r"(?m)^#\s+(.+?)\s*$", text)
-    if m:
-        return m.group(1).strip()
-    return path.stem
+        for line in m.group(1).splitlines():
+            kv = re.match(r'^([A-Za-z_]+):\s*"(.*)"\s*$', line.strip())
+            if kv:
+                meta[kv.group(1)] = kv.group(2).strip()
+    if "title" not in meta:
+        hm = re.search(r"(?m)^#\s+(.+?)\s*$", text)
+        meta["title"] = hm.group(1).strip() if hm else path.stem
+    return meta
+
+
+def _page_nav_title(path: Path) -> str:
+    return _page_front_matter(path).get("title") or path.stem
+
+
+def _page_is_appendix(path: Path) -> bool:
+    meta = _page_front_matter(path)
+    if meta.get("nav_group") == "附录":
+        return True
+    title = meta.get("title") or ""
+    return title.startswith("附录")
 
 
 def build_nav_yaml() -> str:
@@ -431,12 +459,12 @@ def build_nav_yaml() -> str:
         appendix_open = False
         for page in pages:
             page_title = _page_nav_title(page).replace('"', '\\"')
-            is_appendix = page_title.startswith("附录")
+            is_appendix = _page_is_appendix(page)
             if is_appendix and not appendix_open:
                 lines.append('    - "附录":')
                 appendix_open = True
             if appendix_open:
-                # 附录之后的页面一律挂在「附录」下；导读标题若也叫「附录」则显示为「导读」
+                # 一旦进入附录分组，后续页都挂在下面（册末附录块）
                 nav_label = "导读" if page_title == "附录" else page_title
                 lines.append(
                     f'      - "{nav_label}": {directory}/{page.name}'
