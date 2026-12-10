@@ -61,7 +61,6 @@ BOOKS = [
         "source": "第三册 视觉生成",
         "files": [
             "00 目录总览.md",
-            "序章 案例：视觉生成.md",
             "第一部分 生成基础/导读.md",
             "第一部分 生成基础/第1章 基础数学.md",
             "第一部分 生成基础/第2章 对抗生成.md",
@@ -87,13 +86,15 @@ BOOKS = [
             "第四部分 视频生成/第20章 多镜头.md",
             "第四部分 视频生成/第21章 音视频.md",
             "第四部分 视频生成/第22章 视频编辑.md",
+            "第四部分 视频生成/第23章 视频数据.md",
+            "第四部分 视频生成/第24章 现代视频生成模型.md",
             "第五部分 空间生成/导读.md",
-            "第五部分 空间生成/第23章 三维生成.md",
-            "第五部分 空间生成/第24章 交互生成.md",
+            "第五部分 空间生成/第25章 三维生成.md",
+            "第五部分 空间生成/第26章 交互生成.md",
             "第六部分 训练与推理/导读.md",
-            "第六部分 训练与推理/第25章 训练方法.md",
-            "第六部分 训练与推理/第26章 生成评测.md",
-            "第六部分 训练与推理/第27章 推理优化.md",
+            "第六部分 训练与推理/第27章 训练方法.md",
+            "第六部分 训练与推理/第28章 生成评测.md",
+            "第六部分 训练与推理/第29章 推理优化.md",
             "附录/附录A 概率与变分.md",
             "附录/附录B 连续生成.md",
             "附录/附录C 公式与记号.md",
@@ -103,7 +104,7 @@ BOOKS = [
 ]
 
 
-# 第三册全文同步；第一、二册尚在编纂
+# 第二、三册全文同步；第一册仅「尚在编纂」占位（不把正文章节编进站点）
 ACTIVE_BOOK_DIRS = {"02-vlm", "03-generation"}
 COMING_SOON_DIRS = ("01-perception",)
 HOME = """\
@@ -480,9 +481,13 @@ def build_nav_yaml() -> str:
     lines = ["nav:", '  - "现代视觉模型": index.md']
     for book in BOOKS:
         directory = book["directory"]
+        title = book["title"].replace('"', '\\"')
+        if directory in COMING_SOON_DIRS:
+            # 解禁进侧栏，但仍只挂尚在编纂占位页
+            lines.append(f'  - "{title}": {directory}/index.md')
+            continue
         if directory not in ACTIVE_BOOK_DIRS:
             continue
-        title = book["title"].replace('"', '\\"')
         lines.append(f'  - "{title}":')
         lines.append(f"    - {directory}/index.md")
         pages = sorted((DOCS / directory).glob("[0-9][0-9].md"))
