@@ -1,14 +1,28 @@
 {% extends "base.html" %}
 
 {% block site_meta %}
-  {#- 构建期就能定当前册，首屏 CSS 即可藏其它册，不必等 location -#}
+  {#- 构建期定当前册；内联首屏 CSS，避免等 extra.css / JS 时侧栏整树闪一下 -#}
   {% set _url = page.url if page else "" %}
-  {% if "01-architecture" in _url %}
-  <script>document.documentElement.setAttribute("data-book","01-architecture");</script>
-  {% elif "02-systems" in _url %}
-  <script>document.documentElement.setAttribute("data-book","02-systems");</script>
-  {% elif "03-post-training" in _url %}
-  <script>document.documentElement.setAttribute("data-book","03-post-training");</script>
+  {% if "01-perception" in _url %}
+  <script>document.documentElement.setAttribute("data-book","01-perception");</script>
+  {% elif "02-vlm" in _url %}
+  <script>document.documentElement.setAttribute("data-book","02-vlm");</script>
+  {% elif "03-generation" in _url %}
+  <script>document.documentElement.setAttribute("data-book","03-generation");</script>
   {% endif %}
+  <style>
+    /* 与 extra.css 同规则，提前到 head，减少刷新闪烁 */
+    .md-nav__item--pruned {
+      display: none !important;
+    }
+    html[data-book] .md-nav--primary > .md-nav__list > .md-nav__item--nested:not(.md-nav__item--active),
+    .md-nav--primary > .md-nav__list > .md-nav__item--nested:not(.md-nav__item--active) {
+      display: none !important;
+    }
+    html[data-book] .md-nav--primary > .md-nav__list > .md-nav__item:not(.md-nav__item--nested),
+    .md-nav--primary > .md-nav__list > .md-nav__item:not(.md-nav__item--nested) {
+      display: none !important;
+    }
+  </style>
   {{ super() }}
 {% endblock %}
