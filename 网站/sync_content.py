@@ -38,7 +38,6 @@ BOOKS = [
             "第一部分 图文任务/第1章 基础任务.md",
             "第一部分 图文任务/第2章 进阶任务.md",
             "第一部分 图文任务/第3章 图文条件文本生成.md",
-            "第二部分 VLM核心架构/导读.md",
             "第二部分 VLM核心架构/第4章 建模.md",
             "第二部分 VLM核心架构/第5章 视觉编码器.md",
             "第二部分 VLM核心架构/第6章 跨模态.md",
@@ -341,13 +340,48 @@ def materialize_local_images(text, source_path, output_dir, written, changed):
     return "".join(parts)
 
 
+def _part_dir_name(relative_path: str) -> Optional[str]:
+    """「第二部分 VLM核心架构/第4章 …」→「第二部分 VLM核心架构」。"""
+    top = Path(relative_path).parts[0] if Path(relative_path).parts else ""
+    if re.match(r"第.+部分", top):
+        return top
+    return None
+
+
+def _is_part_intro(relative_path: str) -> bool:
+    name = Path(relative_path).name
+    return name == "导读.md" or name.startswith("导读")
+
+
 def write_book(book, written, changed):
     source_dir = SOURCE / book["source"]
     output_dir = DOCS / book["directory"]
     page_number = 0
     kept_names = {"index.md"}
+    # 每个「第N部分 …」在侧栏都要有入口页：有导读用导读，没有则写空标题页
+    emitted_parts: set = set()
+
+    def emit_page(title: str, body: str, nav_group: Optional[str] = None):
+        nonlocal page_number
+        page_number += 1
+        filename = f"{page_number:02d}.md"
+        kept_names.add(filename)
+        write_text(
+            output_dir / filename,
+            front_matter(title, nav_group=nav_group) + body,
+            written,
+            changed,
+        )
 
     for file_index, relative_path in enumerate(book["files"]):
+        part = _part_dir_name(relative_path)
+        is_intro = _is_part_intro(relative_path)
+
+        # 部分下第一篇不是导读时，先插一张只有部分名的空页，避免侧栏并进上一部分
+        if part and part not in emitted_parts and not is_intro:
+            emitted_parts.add(part)
+            emit_page(part, f"# {part}\n")
+
         source_path = resolve_manuscript(source_dir, relative_path)
         text = materialize_local_images(
             source_path.read_text(encoding="utf-8"),
@@ -383,16 +417,11 @@ def write_book(book, written, changed):
         ):
             nav_group = "附录"
 
+        if part and is_intro:
+            emitted_parts.add(part)
+
         for title, section in split_h1(text):
-            page_number += 1
-            filename = f"{page_number:02d}.md"
-            kept_names.add(filename)
-            write_text(
-                output_dir / filename,
-                front_matter(title, nav_group=nav_group) + section,
-                written,
-                changed,
-            )
+            emit_page(title, section, nav_group=nav_group)
 
     if output_dir.exists():
         for path in output_dir.glob("*.md"):
