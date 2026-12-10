@@ -326,6 +326,7 @@
 .md-sidebar--primary .book-section-3 { --section-color: #db2777; }
 .md-sidebar--primary .book-section-4 { --section-color: #059669; }
 .md-sidebar--primary .book-section-5 { --section-color: #d97706; }
+.md-sidebar--primary .book-section-6 { --section-color: #0891b2; }
 .md-sidebar--primary .book-section-appendix { --section-color: #64748b; }
 
 [data-md-color-scheme="slate"] .md-sidebar--primary .book-section-start,
@@ -334,6 +335,7 @@
 [data-md-color-scheme="slate"] .md-sidebar--primary .book-section-3,
 [data-md-color-scheme="slate"] .md-sidebar--primary .book-section-4,
 [data-md-color-scheme="slate"] .md-sidebar--primary .book-section-5,
+[data-md-color-scheme="slate"] .md-sidebar--primary .book-section-6,
 [data-md-color-scheme="slate"] .md-sidebar--primary .book-section-appendix {
   --section-color: #a3a3a3;
 }

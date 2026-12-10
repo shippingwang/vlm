@@ -25,6 +25,15 @@ BOOKS = [
         "source": "第一册 现代视觉算法",
         "files": [
             "00 目录总览.md",
+            "第一部分 表征/第1章 卷积.md",
+            "第一部分 表征/第2章 深入理解图像分类.md",
+            "第一部分 表征/第3章 深度残差网络.md",
+            "第一部分 表征/第4章 高效卷积.md",
+            "第一部分 表征/第5章 多尺度.md",
+            "第二部分 密集预测/第6章 目标检测.md",
+            "第二部分 密集预测/第7章 其他下游任务设计.md",
+            "第三部分 视觉 Transformer/第8章 ViT.md",
+            "第三部分 视觉 Transformer/第9章 未来范式：transformer作为底层架构.md",
         ],
     },
     {
@@ -104,9 +113,9 @@ BOOKS = [
 ]
 
 
-# 第二、三册全文同步；第一册仅「尚在编纂」占位（不把正文章节编进站点）
-ACTIVE_BOOK_DIRS = {"02-vlm", "03-generation"}
-COMING_SOON_DIRS = ("01-perception",)
+# 三册全文同步
+ACTIVE_BOOK_DIRS = {"01-perception", "02-vlm", "03-generation"}
+COMING_SOON_DIRS = ()
 HOME = """\
 ---
 hide:
@@ -331,9 +340,13 @@ def materialize_local_images(text, source_path, output_dir, written, changed):
             path_part = raw.split()[0].strip("\"'")
             src = (source_path.parent / path_part).resolve()
             if not src.is_file():
-                raise FileNotFoundError(
-                    f"Missing figure for {source_path.name}: {path_part}"
+                # 缺图不阻断整站同步；站点先上线正文，图后补
+                print(
+                    f"[sync] missing figure (skipped): {source_path.name}: {path_part}",
+                    flush=True,
                 )
+                i = end + 1
+                continue
             dst = output_dir / "figures" / src.name
             copy_asset(src, dst, written, changed)
             parts.append(f"![{alt}](figures/{src.name})")

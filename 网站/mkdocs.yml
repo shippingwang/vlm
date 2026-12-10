@@ -83,7 +83,20 @@ copyright: ""
 # BEGIN_NAV
 nav:
   - "现代视觉模型": index.md
-  - "第一册 · 现代视觉算法": 01-perception/index.md
+  - "第一册 · 现代视觉算法":
+    - 01-perception/index.md
+    - "第一部分 表征": 01-perception/01.md
+    - "第 1 章 卷积": 01-perception/02.md
+    - "第 2 章 深入理解图像分类": 01-perception/03.md
+    - "第 3 章 深度残差网络": 01-perception/04.md
+    - "第 4 章 高效卷积": 01-perception/05.md
+    - "第 5 章 多尺度": 01-perception/06.md
+    - "第二部分 密集预测": 01-perception/07.md
+    - "第 6 章 目标检测": 01-perception/08.md
+    - "第 7 章 其他下游任务设计": 01-perception/09.md
+    - "第三部分 视觉 Transformer": 01-perception/10.md
+    - "第 8 章 ViT": 01-perception/11.md
+    - "第 9 章 未来范式：transformer作为底层架构": 01-perception/12.md
   - "第二册 · 视觉语言建模":
     - 02-vlm/index.md
     - "第一部分 图文任务体系": 02-vlm/01.md
