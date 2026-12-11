@@ -53,6 +53,8 @@
     {% set class = class ~ " book-section-start book-section-5" %}
   {% elif _t.startswith("第六部分") %}
     {% set class = class ~ " book-section-start book-section-6" %}
+  {% elif _t.startswith("第七部分") %}
+    {% set class = class ~ " book-section-start book-section-7" %}
   {% elif _t == "附录" or _t.startswith("附录 A") or _t.startswith("附录A") %}
     {% set class = class ~ " book-section-start book-section-appendix" %}
   {% endif %}

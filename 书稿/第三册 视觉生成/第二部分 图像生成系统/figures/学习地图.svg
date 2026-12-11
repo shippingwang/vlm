@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1350" viewBox="0 0 1440 1350" role="img" aria-labelledby="title desc"><title id="title">图像生成学习地图</title><desc id="desc">第4章扩散连接第5章LDM与第6章生成网络，组件在第7章Pipeline汇合；连续生成与流是扩展路线，各图像任务按需求分支。</desc><rect width="100%" height="100%" fill="white"/>
+<text x="56" y="64" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="700" fill="#203047">图像生成 · 学习地图</text>
+<text x="56" y="103" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#64748b">实线：知识依赖或组件汇合     虚线：扩展路线     同层可交叉阅读，任务按需选择。</text>
+<rect x="56" y="135" width="1328" height="85" rx="16" fill="#f5f7fa" stroke="#dce4ee"/>
+<text x="80" y="170" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#203047">准备知识</text>
+<text x="80" y="203" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#64748b">第1章数学 · 第3章Latent与VAE ｜ 卷积、注意力与Transformer沿用前册</text>
+<path d="M 446 372 C 478 372 492 372 524 372" fill="none" stroke="#aab7c7" stroke-width="2" stroke-linecap="round"/>
+<polygon points="524,372 514.0,368.0 514.0,376.0" fill="#aab7c7"/>
+<path d="M 251 318 C 251 263 1187 263 1187 318" fill="none" stroke="#aab7c7" stroke-width="2" stroke-linecap="round"/>
+<polygon points="1187,318 1191.0,308.0 1183.0,308.0" fill="#aab7c7"/>
+<text x="720" y="265" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#64748b">时间与预测目标</text>
+<path d="M 719 426 C 719 474 719 501 719 540" fill="none" stroke="#aab7c7" stroke-width="2" stroke-linecap="round"/>
+<polygon points="719,540 723.0,530.0 715.0,530.0" fill="#aab7c7"/>
+<path d="M 1187 426 C 1187 476 1034 491 1034 540" fill="none" stroke="#aab7c7" stroke-width="2" stroke-linecap="round"/>
+<polygon points="1034,540 1038.0,530.0 1030.0,530.0" fill="#aab7c7"/>
+<path d="M 251 426 C 251 475 405 493 405 540" fill="none" stroke="#aab7c7" stroke-width="2" stroke-linecap="round"/>
+<polygon points="405,540 409.0,530.0 401.0,530.0" fill="#aab7c7"/>
+<path d="M 56 372 C 21 372 21 790 56 790" fill="none" stroke="#aab7c7" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 6"/>
+<polygon points="56,790 46.0,786.0 46.0,794.0" fill="#aab7c7"/>
+<path d="M 646 790 C 694 790 734 790 782 790" fill="none" stroke="#aab7c7" stroke-width="2" stroke-linecap="round"/>
+<polygon points="782,790 772.0,786.0 772.0,794.0" fill="#aab7c7"/>
+<path d="M 1180 649 C 1409 649 1409 790 1384 790" fill="none" stroke="#aab7c7" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 6"/>
+<polygon points="1384,790 1394.0,794.0 1394.0,786.0" fill="#aab7c7"/>
+<text x="56" y="300" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#64748b">01  从扩散到系统组件</text>
+<rect x="56" y="318" width="390" height="108" rx="16" fill="#eaf1fb" stroke="#dce4ee"/>
+<text x="78" y="354" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#203047">4 · Diffusion</text>
+<text x="78" y="387" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#64748b">加噪、损失、DDPM、DDIM</text>
+<rect x="524" y="318" width="390" height="108" rx="16" fill="#eaf1fb" stroke="#dce4ee"/>
+<text x="546" y="354" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#203047">5 · LDM</text>
+<text x="546" y="387" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#64748b">VAE、latent坐标与两阶段训练</text>
+<rect x="992" y="318" width="390" height="108" rx="16" fill="#eaf1fb" stroke="#dce4ee"/>
+<text x="1014" y="354" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#203047">6 · 生成网络</text>
+<text x="1014" y="387" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#64748b">时间嵌入、条件注入、骨干</text>
+<text x="56" y="490" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#64748b">02  组件汇合</text>
+<rect x="56" y="540" width="1328" height="109" rx="16" fill="#eaf1fb" stroke="#dce4ee"/>
+<text x="80" y="579" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#203047">7 · Pipeline</text>
+<text x="80" y="617" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#254b83">文字编码 → 条件预测与CFG → 调度器更新 → VAE解码 ｜ 加噪源图可进入图生图</text>
+<text x="56" y="704" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#64748b">03  连续生成扩展 · 扩散系统已经完整，按所用模型继续</text>
+<rect x="56" y="736" width="590" height="115" rx="16" fill="#f1eef8" stroke="#dce4ee"/>
+<text x="78" y="772" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#203047">8 · 连续生成</text>
+<text x="78" y="805" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#64748b">分数、SDE、概率流ODE、数值求解</text>
+<text x="78" y="831" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#64748b">解释扩散，并建立连续分布输运语言</text>
+<rect x="782" y="736" width="602" height="115" rx="16" fill="#f1eef8" stroke="#dce4ee"/>
+<text x="804" y="772" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#203047">9 · Flow Matching</text>
+<text x="804" y="805" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#64748b">路径、速度回归、耦合与Reflow</text>
+<text x="804" y="831" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#64748b">复用VAE、文字与网络，改用速度ODE</text>
+<text x="56" y="908" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#64748b">04  任务分支 · 从第7章进入；流模型再补第8、9章</text>
+<path d="M 720 649 C 720 666 720 935 720 956" fill="none" stroke="#aab7c7" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 6"/>
+<polygon points="720,956 724.0,946.0 716.0,946.0" fill="#aab7c7"/>
+<path d="M 720 956 C 720 972 210 972 210 997" fill="none" stroke="#aab7c7" stroke-width="2" stroke-linecap="round"/>
+<polygon points="210,997 214.0,987.0 206.0,987.0" fill="#aab7c7"/>
+<path d="M 720 956 C 720 972 550 972 550 997" fill="none" stroke="#aab7c7" stroke-width="2" stroke-linecap="round"/>
+<polygon points="550,997 554.0,987.0 546.0,987.0" fill="#aab7c7"/>
+<path d="M 720 956 C 720 972 890 972 890 997" fill="none" stroke="#aab7c7" stroke-width="2" stroke-linecap="round"/>
+<polygon points="890,997 894.0,987.0 886.0,987.0" fill="#aab7c7"/>
+<path d="M 720 956 C 720 972 1230 972 1230 997" fill="none" stroke="#aab7c7" stroke-width="2" stroke-linecap="round"/>
+<polygon points="1230,997 1234.0,987.0 1226.0,987.0" fill="#aab7c7"/>
+<rect x="56" y="997" width="308" height="124" rx="16" fill="#edf6f2" stroke="#dce4ee"/>
+<text x="78" y="1033" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#203047">文生图与图生图</text>
+<text x="78" y="1066" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#64748b">第7章 · 完整生成与源图起点</text>
+<text x="78" y="1092" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#64748b">流Pipeline见第9章</text>
+<rect x="396" y="997" width="308" height="124" rx="16" fill="#edf6f2" stroke="#dce4ee"/>
+<text x="418" y="1033" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#203047">结构与布局</text>
+<text x="418" y="1066" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#64748b">第10章 · 边缘、姿态、深度</text>
+<text x="418" y="1092" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#64748b">增加空间条件</text>
+<rect x="736" y="997" width="308" height="124" rx="16" fill="#edf6f2" stroke="#dce4ee"/>
+<text x="758" y="1033" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#203047">编辑与重绘</text>
+<text x="758" y="1066" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#64748b">第11章 · 指令、掩码与反演</text>
+<text x="758" y="1092" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#64748b">不同编辑路线按需学习</text>
+<rect x="1076" y="997" width="308" height="124" rx="16" fill="#edf6f2" stroke="#dce4ee"/>
+<text x="1098" y="1033" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#203047">主体与参考</text>
+<text x="1098" y="1066" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#64748b">第10、12章 · 图像适配与训练</text>
+<text x="1098" y="1092" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#64748b">参考适配、实例训练可选</text>
+<text x="56" y="1174" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="700" fill="#203047">方法分支 · 第四部分</text>
+<rect x="56" y="1195" width="1328" height="92" rx="16" fill="#f5f7fa" stroke="#dce4ee"/>
+<text x="80" y="1231" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="#203047">第14章 自回归与VAR ｜ 第15章 并行生成 ｜ 第16章 统一模型</text>
+<text x="80" y="1266" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#64748b">第三部分先学习控制、编辑与主体适配；第四部分按生成范式继续选读。</text>
+<text x="56" y="1320" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" fill="#64748b">少步蒸馏、一致性、DMD等继续见第七部分；进入基本编辑前无需先学完加速方法。</text>
+</svg>
