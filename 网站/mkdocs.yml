@@ -146,24 +146,25 @@ nav:
     - "第 18 章 视频模型": 03-generation/23.md
     - "第 19 章 运动控制": 03-generation/24.md
     - "第 20 章 长视频": 03-generation/25.md
-    - "第 21 章 多镜头": 03-generation/26.md
-    - "第 22 章 音视频": 03-generation/27.md
-    - "第 23 章 视频编辑": 03-generation/28.md
-    - "第 24 章 视频数据": 03-generation/29.md
-    - "第 25 章 现代视频生成模型": 03-generation/30.md
-    - "第六部分 空间生成": 03-generation/31.md
-    - "第 26 章 三维生成": 03-generation/32.md
-    - "第 27 章 交互生成": 03-generation/33.md
-    - "第七部分 训练与加速": 03-generation/34.md
-    - "第 28 章 训练方法": 03-generation/35.md
-    - "第 29 章 少步生成": 03-generation/36.md
-    - "第 30 章 一致性模型": 03-generation/37.md
-    - "第 31 章 分布蒸馏": 03-generation/38.md
-    - "第 32 章 生成评测": 03-generation/39.md
-    - "第 33 章 推理优化": 03-generation/40.md
+    - "20.1 联合与分段生成": 03-generation/26.md
+    - "第 21 章 多镜头": 03-generation/27.md
+    - "第 22 章 音视频": 03-generation/28.md
+    - "第 23 章 视频编辑": 03-generation/29.md
+    - "第 24 章 视频数据": 03-generation/30.md
+    - "第 25 章 现代视频生成模型": 03-generation/31.md
+    - "第六部分 空间生成": 03-generation/32.md
+    - "第 26 章 三维生成": 03-generation/33.md
+    - "第 27 章 交互生成": 03-generation/34.md
+    - "第七部分 训练与加速": 03-generation/35.md
+    - "第 28 章 训练方法": 03-generation/36.md
+    - "第 29 章 少步生成": 03-generation/37.md
+    - "第 30 章 一致性模型": 03-generation/38.md
+    - "第 31 章 分布蒸馏": 03-generation/39.md
+    - "第 32 章 生成评测": 03-generation/40.md
+    - "第 33 章 推理优化": 03-generation/41.md
     - "附录":
-      - "附录 A 概率与变分": 03-generation/41.md
-      - "附录 B 连续生成": 03-generation/42.md
-      - "附录 C 公式与记号": 03-generation/43.md
-      - "附录 D 最小实现": 03-generation/44.md
+      - "附录 A 概率与变分": 03-generation/42.md
+      - "附录 B 连续生成": 03-generation/43.md
+      - "附录 C 公式与记号": 03-generation/44.md
+      - "附录 D 最小实现": 03-generation/45.md
 # END_NAV
