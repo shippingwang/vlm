@@ -135,7 +135,7 @@ nav:
     - "第三部分 可控图像生成": 03-generation/12.md
     - "第 10 章 图像控制": 03-generation/13.md
     - "第 11 章 图像编辑": 03-generation/14.md
-    - "第 12 章 主体适配": 03-generation/15.md
+    - "第 12 章 一致性与个性化": 03-generation/15.md
     - "第 13 章 现代图像生成模型": 03-generation/16.md
     - "第四部分 自回归与并行生成": 03-generation/17.md
     - "第 14 章 图像自回归": 03-generation/18.md
@@ -147,7 +147,7 @@ nav:
     - "第 19 章 运动控制": 03-generation/24.md
     - "第 20 章 长视频": 03-generation/25.md
     - "20.1 联合与分段生成": 03-generation/26.md
-    - "第 21 章 多镜头": 03-generation/27.md
+    - "第 21 章 多镜头设计": 03-generation/27.md
     - "第 22 章 音视频": 03-generation/28.md
     - "第 23 章 视频编辑": 03-generation/29.md
     - "第 24 章 视频数据": 03-generation/30.md
