@@ -152,9 +152,9 @@ nav:
     - "第 23 章 视频编辑": 03-generation/29.md
     - "第 24 章 视频数据": 03-generation/30.md
     - "第 25 章 现代视频生成模型": 03-generation/31.md
-    - "第六部分 空间生成": 03-generation/32.md
-    - "第 26 章 三维生成": 03-generation/33.md
-    - "第 27 章 交互生成": 03-generation/34.md
+    - "第六部分 世界模型": 03-generation/32.md
+    - "第 26 章 交互式生成": 03-generation/33.md
+    - "第 27 章 JEPA 与动作规划": 03-generation/34.md
     - "第七部分 训练与加速": 03-generation/35.md
     - "第 28 章 训练方法": 03-generation/36.md
     - "第 29 章 少步生成": 03-generation/37.md

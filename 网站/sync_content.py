@@ -66,7 +66,7 @@ BOOKS = [
     {
         "directory": "03-generation",
         "title": "第三册 · 视觉生成",
-        "description": "生成基础，图像与视频生成，空间生成，训练与加速。",
+        "description": "生成基础，图像与视频生成，世界模型，训练与加速。",
         "source": "第三册 视觉生成",
         "files": [
             "00 目录总览.md",
@@ -100,9 +100,9 @@ BOOKS = [
             "第五部分 视频生成/第23章 视频编辑.md",
             "第五部分 视频生成/第24章 视频数据.md",
             "第五部分 视频生成/第25章 现代视频生成模型.md",
-            "第六部分 空间生成/导读.md",
-            "第六部分 空间生成/第26章 三维生成.md",
-            "第六部分 空间生成/第27章 交互生成.md",
+            "第六部分 世界模型/导读.md",
+            "第六部分 世界模型/第26章 交互式生成.md",
+            "第六部分 世界模型/第27章 JEPA 与动作规划.md",
             "第七部分 训练与加速/导读.md",
             "第七部分 训练与加速/第28章 训练方法.md",
             "第七部分 训练与加速/第29章 少步生成.md",
@@ -381,6 +381,8 @@ def write_book(book, written, changed):
     output_dir = DOCS / book["directory"]
     page_number = 0
     kept_names = {"index.md"}
+    index_text = ""
+    first_pages = {}
     # 每个「第N部分 …」在侧栏都要有入口页：有导读用导读，没有则写空标题页
     emitted_parts: set = set()
 
@@ -424,12 +426,7 @@ def write_book(book, written, changed):
                 "  - toc\n"
                 "---\n\n"
             )
-            write_text(
-                output_dir / "index.md",
-                index_fm + text,
-                written,
-                changed,
-            )
+            index_text = index_fm + text
             continue
 
         # 源路径在「附录/」下时，侧栏必须挂到「附录」分组；
@@ -445,6 +442,12 @@ def write_book(book, written, changed):
 
         for title, section in split_h1(text):
             emit_page(title, section, nav_group=nav_group)
+            first_pages.setdefault(relative_path, f"{page_number:02d}.md")
+
+    # 书稿目录使用原文件名，网站按实际分页后的编号链接到各章首页。
+    for source, page in first_pages.items():
+        index_text = index_text.replace(f"](<{source}>)", f"]({page})")
+    write_text(output_dir / "index.md", index_text, written, changed)
 
     if output_dir.exists():
         for path in output_dir.glob("*.md"):
