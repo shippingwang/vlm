@@ -8,6 +8,7 @@ to ./docs in a stable reading order.
 
 from pathlib import Path
 from typing import List, Optional
+import posixpath
 import re
 import shutil
 
@@ -84,36 +85,40 @@ BOOKS = [
             "第三部分 可控图像生成/导读.md",
             "第三部分 可控图像生成/第10章 图像控制.md",
             "第三部分 可控图像生成/第11章 图像编辑.md",
-            "第三部分 可控图像生成/第12章 一致性与个性化.md",
-            "第三部分 可控图像生成/第13章 现代图像生成模型.md",
+            "第三部分 可控图像生成/第12章 主体保护与图像合成.md",
+            "第三部分 可控图像生成/第13章 一致性与个性化.md",
+            "第三部分 可控图像生成/第14章 人像生成与编辑.md",
+            "第三部分 可控图像生成/第15章 虚拟试穿.md",
+            "第三部分 可控图像生成/第16章 图像恢复与增强.md",
+            "第三部分 可控图像生成/第17章 商品与视觉设计.md",
+            "第三部分 可控图像生成/第18章 风格与场景生成.md",
+            "第三部分 可控图像生成/第19章 图像训练数据.md",
+            "第三部分 可控图像生成/第20章 现代图像生成模型.md",
+            "第三部分 可控图像生成/第21章 图像生成系统实战.md",
             "第四部分 自回归与并行生成/导读.md",
-            "第四部分 自回归与并行生成/第14章 图像自回归.md",
-            "第四部分 自回归与并行生成/第15章 并行生成.md",
-            "第四部分 自回归与并行生成/第16章 统一模型.md",
+            "第四部分 自回归与并行生成/第22章 图像自回归.md",
+            "第四部分 自回归与并行生成/第23章 并行生成.md",
+            "第四部分 自回归与并行生成/第24章 统一模型.md",
             "第五部分 视频生成/导读.md",
-            "第五部分 视频生成/第17章 视频表示.md",
-            "第五部分 视频生成/第18章 视频模型.md",
-            "第五部分 视频生成/第19章 运动控制.md",
-            "第五部分 视频生成/第20章 长视频.md",
-            "第五部分 视频生成/第21章 多镜头设计.md",
-            "第五部分 视频生成/第22章 音视频.md",
-            "第五部分 视频生成/第23章 视频编辑.md",
-            "第五部分 视频生成/第24章 视频数据.md",
-            "第五部分 视频生成/第25章 现代视频生成模型.md",
+            "第五部分 视频生成/第25章 视频表示.md",
+            "第五部分 视频生成/第26章 视频模型.md",
+            "第五部分 视频生成/第27章 运动控制.md",
+            "第五部分 视频生成/第28章 长视频.md",
+            "第五部分 视频生成/第29章 多镜头设计.md",
+            "第五部分 视频生成/第30章 音视频.md",
+            "第五部分 视频生成/第31章 视频编辑.md",
+            "第五部分 视频生成/第32章 视频数据.md",
+            "第五部分 视频生成/第33章 现代视频生成模型.md",
             "第六部分 世界模型/导读.md",
-            "第六部分 世界模型/第26章 交互式生成.md",
-            "第六部分 世界模型/第27章 JEPA 与动作规划.md",
+            "第六部分 世界模型/第34章 交互式生成.md",
+            "第六部分 世界模型/第35章 JEPA 与动作规划.md",
             "第七部分 训练与加速/导读.md",
-            "第七部分 训练与加速/第28章 训练方法.md",
-            "第七部分 训练与加速/第29章 少步生成.md",
-            "第七部分 训练与加速/第30章 一致性模型.md",
-            "第七部分 训练与加速/第31章 分布蒸馏.md",
-            "第七部分 训练与加速/第32章 生成评测.md",
-            "第七部分 训练与加速/第33章 推理优化.md",
-            "附录/附录A 概率与变分.md",
-            "附录/附录B 连续生成.md",
-            "附录/附录C 公式与记号.md",
-            "附录/附录D 最小实现.md",
+            "第七部分 训练与加速/第36章 训练方法.md",
+            "第七部分 训练与加速/第37章 少步生成.md",
+            "第七部分 训练与加速/第38章 一致性模型.md",
+            "第七部分 训练与加速/第39章 分布蒸馏.md",
+            "第七部分 训练与加速/第40章 生成评测.md",
+            "第七部分 训练与加速/第41章 推理优化.md",
         ],
     },
 ]
@@ -383,20 +388,21 @@ def write_book(book, written, changed):
     kept_names = {"index.md"}
     index_text = ""
     first_pages = {}
+    chapter_links = {}
     # 每个「第N部分 …」在侧栏都要有入口页：有导读用导读，没有则写空标题页
     emitted_parts: set = set()
 
-    def emit_page(title: str, body: str, nav_group: Optional[str] = None):
+    def emit_page(title: str, body: str, nav_group: Optional[str] = None, *, source=None):
         nonlocal page_number
         page_number += 1
         filename = f"{page_number:02d}.md"
         kept_names.add(filename)
-        write_text(
-            output_dir / filename,
-            front_matter(title, nav_group=nav_group) + body,
-            written,
-            changed,
-        )
+        text = front_matter(title, nav_group=nav_group) + body
+        if source and ".md>)" in text:
+            # 正文可能引用后面尚未编号的章节，等全册分页后再写入。
+            chapter_links[filename] = (source.parent.as_posix(), text)
+        else:
+            write_text(output_dir / filename, text, written, changed)
 
     for file_index, relative_path in enumerate(book["files"]):
         part = _part_dir_name(relative_path)
@@ -440,14 +446,24 @@ def write_book(book, written, changed):
         if part and is_intro:
             emitted_parts.add(part)
 
+        source = source_path.relative_to(source_dir)
         for title, section in split_h1(text):
-            emit_page(title, section, nav_group=nav_group)
-            first_pages.setdefault(relative_path, f"{page_number:02d}.md")
+            emit_page(title, section, nav_group=nav_group, source=source)
+            page = f"{page_number:02d}.md"
+            first_pages.setdefault(relative_path, page)
+            first_pages.setdefault(source.as_posix(), page)
 
     # 书稿目录使用原文件名，网站按实际分页后的编号链接到各章首页。
     for source, page in first_pages.items():
         index_text = index_text.replace(f"](<{source}>)", f"]({page})")
     write_text(output_dir / "index.md", index_text, written, changed)
+
+    # 正文的相对链接从原稿所在的目录算起，生成的页面则在同一目录。
+    for filename, (parent, text) in chapter_links.items():
+        for source, page in first_pages.items():
+            target = posixpath.relpath(source, parent)
+            text = text.replace(f"](<{target}>)", f"]({page})")
+        write_text(output_dir / filename, text, written, changed)
 
     if output_dir.exists():
         for path in output_dir.glob("*.md"):

@@ -363,7 +363,7 @@ x_0=a_tx_t-b_tv,
 \widehat x_0=(x_t-b_t\widehat\epsilon)/a_t.
 \]
 
-这些关系要求使用同一路径与同一组系数。代数上可以换算，不意味着不同预测目标在相同权重下具有完全相同的优化行为。第28章会讨论目标与权重的关系。
+这些关系要求使用同一路径与同一组系数。代数上可以换算，不意味着不同预测目标在相同权重下具有完全相同的优化行为。第36章会讨论目标与权重的关系。
 
 本节的v是一种扩散参数化；第9章Flow Matching直接回归路径速度，定义不同。模型输出形状可以相同，但数值含义必须由训练目标确定。
 
@@ -432,9 +432,3 @@ Noise schedule将时间对应到噪声强度，时间嵌入将这个时间送入
 | 主要循环 | 数据批量与优化步骤 | 从高噪声到数据端的时间步序列 |
 
 下一章沿用同一个训练目标与反向更新，将图像状态换成VAE编码后的latent。像素空间扩散与latent扩散因此具有直接的计算联系。
-
-## 延伸阅读
-
-- Ho et al. [Denoising Diffusion Probabilistic Models](https://arxiv.org/abs/2006.11239).
-- Song et al. [Denoising Diffusion Implicit Models](https://arxiv.org/abs/2010.02502).
-- Nichol and Dhariwal. [Improved Denoising Diffusion Probabilistic Models](https://arxiv.org/abs/2102.09672).

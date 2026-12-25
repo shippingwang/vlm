@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 285" width="1020" height="285" role="img" aria-labelledby="title">
+<title id="title">采样从 32 步减到 4 步时整张图像的生成耗时</title>
+<defs>
+<marker id="i" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#506980"/></marker>
+<marker id="b" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#255F98"/></marker>
+<marker id="g" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#157562"/></marker>
+<marker id="o" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#9a501e"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle">
+<rect x="168" y="18" width="27" height="22" rx="4" fill="#255F98"/>
+<text x="258" y="35.7" font-size="22" fill="#213950" font-weight="500">文字编码</text>
+<rect x="405" y="18" width="27" height="22" rx="4" fill="#157562"/>
+<text x="495" y="35.7" font-size="22" fill="#213950" font-weight="500">采样</text>
+<rect x="642" y="18" width="27" height="22" rx="4" fill="#9a501e"/>
+<text x="732" y="35.7" font-size="22" fill="#213950" font-weight="500">图像解码</text>
+<text x="71" y="106.05" font-size="23" fill="#213950" font-weight="600">32 步</text>
+<rect x="130" y="71" width="37.400000000000006" height="54" fill="#255F98"/>
+<text x="148.7" y="104.65" font-size="19" fill="white" font-weight="600">20</text>
+<rect x="167.4" y="71" width="598.4000000000001" height="54" fill="#157562"/>
+<text x="466.6" y="105.7" font-size="22" fill="white" font-weight="600">320</text>
+<rect x="765.8000000000001" y="71" width="112.2" height="54" fill="#9a501e"/>
+<text x="821.9000000000001" y="105.7" font-size="22" fill="white" font-weight="600">60</text>
+<text x="945.0000000000001" y="105.35" font-size="21" fill="#213950" font-weight="600">400 毫秒</text>
+<text x="71" y="193.05" font-size="23" fill="#213950" font-weight="600">4 步</text>
+<rect x="130" y="158" width="37.400000000000006" height="54" fill="#255F98"/>
+<text x="148.7" y="191.65" font-size="19" fill="white" font-weight="600">20</text>
+<rect x="167.4" y="158" width="74.80000000000001" height="54" fill="#157562"/>
+<text x="204.8" y="192.7" font-size="22" fill="white" font-weight="600">40</text>
+<rect x="242.20000000000002" y="158" width="112.2" height="54" fill="#9a501e"/>
+<text x="298.3" y="192.7" font-size="22" fill="white" font-weight="600">60</text>
+<text x="421.40000000000003" y="192.35" font-size="21" fill="#213950" font-weight="600">120 毫秒</text>
+<path d="M130 234H878" stroke="#b5c2d0" stroke-width="2"/>
+<path d="M130 234v7" stroke="#b5c2d0" stroke-width="2"/>
+<text x="130" y="266.65" font-size="19" fill="#506980" font-weight="500">0</text>
+<path d="M317 234v7" stroke="#b5c2d0" stroke-width="2"/>
+<text x="317" y="266.65" font-size="19" fill="#506980" font-weight="500">100</text>
+<path d="M504 234v7" stroke="#b5c2d0" stroke-width="2"/>
+<text x="504" y="266.65" font-size="19" fill="#506980" font-weight="500">200</text>
+<path d="M691 234v7" stroke="#b5c2d0" stroke-width="2"/>
+<text x="691" y="266.65" font-size="19" fill="#506980" font-weight="500">300</text>
+<path d="M878 234v7" stroke="#b5c2d0" stroke-width="2"/>
+<text x="878" y="266.65" font-size="19" fill="#506980" font-weight="500">400</text>
+<text x="945" y="265.65" font-size="19" fill="#506980" font-weight="500">毫秒</text>
+</g>
+</svg>

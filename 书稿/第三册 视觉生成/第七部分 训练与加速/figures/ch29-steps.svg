@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 300" width="950" height="300" role="img" aria-labelledby="title">
+<title id="title">渐进蒸馏如何把四步采样压缩成两步、一步</title>
+<defs>
+<marker id="i" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#506980"/></marker>
+<marker id="b" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#255F98"/></marker>
+<marker id="g" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#157562"/></marker>
+<marker id="o" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#9a501e"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle">
+<path d="M198 32v230" stroke="#dce4eb" stroke-width="2" stroke-dasharray="4 5"/>
+<path d="M370 32v230" stroke="#dce4eb" stroke-width="2" stroke-dasharray="4 5"/>
+<path d="M542 32v230" stroke="#dce4eb" stroke-width="2" stroke-dasharray="4 5"/>
+<path d="M714 32v230" stroke="#dce4eb" stroke-width="2" stroke-dasharray="4 5"/>
+<path d="M886 32v230" stroke="#dce4eb" stroke-width="2" stroke-dasharray="4 5"/>
+<text x="80" y="60.7" font-size="22" fill="#506980" font-weight="600">教师 · 四步</text>
+<rect x="161" y="25.5" width="74" height="55" rx="10" fill="#eff3f7" stroke="#506980" stroke-width="1.8"/>
+<text x="198" y="61.75" font-size="25" fill="#506980" font-weight="600">A</text>
+<path d="M236 53 L330 53" fill="none" stroke="#506980" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#i)"/>
+<rect x="333" y="25.5" width="74" height="55" rx="10" fill="#eff3f7" stroke="#506980" stroke-width="1.8"/>
+<text x="370" y="61.75" font-size="25" fill="#506980" font-weight="600">B</text>
+<path d="M408 53 L502 53" fill="none" stroke="#506980" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#i)"/>
+<rect x="505" y="25.5" width="74" height="55" rx="10" fill="#eff3f7" stroke="#506980" stroke-width="1.8"/>
+<text x="542" y="61.75" font-size="25" fill="#506980" font-weight="600">C</text>
+<path d="M580 53 L674 53" fill="none" stroke="#506980" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#i)"/>
+<rect x="677" y="25.5" width="74" height="55" rx="10" fill="#eff3f7" stroke="#506980" stroke-width="1.8"/>
+<text x="714" y="61.75" font-size="25" fill="#506980" font-weight="600">D</text>
+<path d="M752 53 L846 53" fill="none" stroke="#506980" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#i)"/>
+<rect x="849" y="25.5" width="74" height="55" rx="10" fill="#eff3f7" stroke="#506980" stroke-width="1.8"/>
+<text x="886" y="61.75" font-size="25" fill="#506980" font-weight="600">甲</text>
+<text x="80" y="156.7" font-size="22" fill="#255F98" font-weight="600">学生 · 两步</text>
+<rect x="161" y="121.5" width="74" height="55" rx="10" fill="#e6f0fc" stroke="#255F98" stroke-width="1.8"/>
+<text x="198" y="157.75" font-size="25" fill="#255F98" font-weight="600">A</text>
+<path d="M236 149 L502 149" fill="none" stroke="#255F98" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#b)"/>
+<rect x="505" y="121.5" width="74" height="55" rx="10" fill="#e6f0fc" stroke="#255F98" stroke-width="1.8"/>
+<text x="542" y="157.75" font-size="25" fill="#255F98" font-weight="600">C</text>
+<path d="M580 149 L846 149" fill="none" stroke="#255F98" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#b)"/>
+<rect x="849" y="121.5" width="74" height="55" rx="10" fill="#e6f0fc" stroke="#255F98" stroke-width="1.8"/>
+<text x="886" y="157.75" font-size="25" fill="#255F98" font-weight="600">甲</text>
+<text x="80" y="252.7" font-size="22" fill="#157562" font-weight="600">学生 · 一步</text>
+<rect x="161" y="217.5" width="74" height="55" rx="10" fill="#dbf4ed" stroke="#157562" stroke-width="1.8"/>
+<text x="198" y="253.75" font-size="25" fill="#157562" font-weight="600">A</text>
+<path d="M236 245 L846 245" fill="none" stroke="#157562" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="849" y="217.5" width="74" height="55" rx="10" fill="#dbf4ed" stroke="#157562" stroke-width="1.8"/>
+<text x="886" y="253.75" font-size="25" fill="#157562" font-weight="600">甲</text>
+</g>
+</svg>

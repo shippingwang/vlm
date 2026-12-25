@@ -582,10 +582,3 @@ KL项推动二者协调，同时也约束每张图携带的信息。实际模型
 这些是基础设定的局限，不意味着所有VAE都只能生成模糊图像。更丰富的层次表示、先验与解码分布能够改善结果。本书接下来选择另一条主线：学习一个逐步生成的模型，让状态从简单噪声逐渐形成数据。
 
 下一章先在图像空间中讲扩散：规定前向加噪过程，再学习反向生成。之后再将它放进VAE学到的latent中。这样，VAE负责可重建的图像表示，扩散模型负责学习这些表示怎样生成，两者组成latent图像生成系统。
-
-## 延伸阅读
-
-- Simon J. D. Prince. [Understanding Deep Learning](../../../../UnderstandingDeepLearning_02_09_26_C.pdf)，第17章，尤其是17.1—17.7节。本章参考其从概率模型、训练困难到变分推断的组织方式，图示与表述重新编写。
-- Kingma and Welling. [Auto-Encoding Variational Bayes](https://arxiv.org/abs/1312.6114).
-- Kingma and Welling. [An Introduction to Variational Autoencoders](https://arxiv.org/abs/1906.02691).
-- Rombach et al. [High-Resolution Image Synthesis with Latent Diffusion Models](https://arxiv.org/abs/2112.10752).

@@ -268,8 +268,3 @@ z_T\xrightarrow{\text{扩散反向链}}\widehat z_0
 但自编码器不能随意替换。即使两个VAE输出相同尺寸，它们也可能采用不同的通道语义、数值尺度和数据预处理。扩散模型学到的是特定坐标中的分布，替换表示通常需要重新训练或专门适配。
 
 下一章沿着一次网络调用展开：输入怎样表示当前状态，时间怎样进入每个计算块，文字条件又怎样影响空间特征。它们补齐的是生成网络的实现细节，不会改变本章已经建立的LDM流程。
-
-## 延伸阅读
-
-- Rombach et al. [High-Resolution Image Synthesis with Latent Diffusion Models](https://arxiv.org/abs/2112.10752).
-- Kingma and Welling. [Auto-Encoding Variational Bayes](https://arxiv.org/abs/1312.6114).

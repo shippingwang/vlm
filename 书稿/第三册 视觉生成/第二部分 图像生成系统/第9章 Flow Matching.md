@@ -250,7 +250,7 @@ x_0=x_t-tu_t,
 \delta\epsilon=(1-t)\,\delta v.
 \]
 
-因此，在不同时间直接比较数据、噪声和速度的均方误差，会隐含不同的时间权重。代数上能换算目标，不代表保持同一数值权重就得到相同的训练问题。这与第4章不同扩散参数化之间的关系相呼应，也是第28章进一步讨论目标权重的基础。
+因此，在不同时间直接比较数据、噪声和速度的均方误差，会隐含不同的时间权重。代数上能换算目标，不代表保持同一数值权重就得到相同的训练问题。这与第4章不同扩散参数化之间的关系相呼应，也是第36章进一步讨论目标权重的基础。
 
 最后，Euler从 \(t\) 一步走到0时恰好得到 \(x_t-tv_\theta(x_t,t)\)。这个形式与干净数据估计相同，但一步准确性仍要求该段场能被当前速度充分代表；仅凭等式形式，不能推导普通流模型已经具备高质量的一步生成能力。
 
@@ -429,9 +429,3 @@ Flow Matching提供了一种训练连续速度场的方法：用路径回归代�
 Flow Matching改变的是连续路径的构造与速度的学习方式，不需要把前面学过的表示和条件组件全部推翻。第8章已经说明，扩散也可以导出速度ODE；本章又说明，适当高斯路径的速度与分数可以换算。方法之间存在联系，同时各自的训练定义仍需讲清。
 
 第三部分接着讨论图像控制、编辑和主体适配。第四部分再介绍自回归、MaskGIT、MAR及统一模型，展示表示、位置预测与连续生成的不同组合。关注模型训练与采样成本时，可以继续阅读第七部分。
-
-## 延伸阅读
-
-- Lipman et al. [Flow Matching for Generative Modeling](https://arxiv.org/abs/2210.02747).
-- Liu et al. [Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow](https://arxiv.org/abs/2209.03003).
-- Albergo and Vanden-Eijnden. [Building Normalizing Flows with Stochastic Interpolants](https://arxiv.org/abs/2209.15571).

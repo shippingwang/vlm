@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 365" width="980" height="365" role="img" aria-labelledby="title">
+<title id="title">一致性蒸馏的两条计算路径</title>
+<defs>
+<marker id="i" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#506980"/></marker>
+<marker id="b" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#255F98"/></marker>
+<marker id="g" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#157562"/></marker>
+<marker id="o" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#9a501e"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle">
+<rect x="22" y="139" width="68" height="62" rx="10" fill="#eff3f7" stroke="#506980" stroke-width="1.8"/>
+<text x="56" y="179.1" font-size="26" fill="#506980" font-weight="600">B</text>
+<rect x="445" y="46" width="170" height="64" rx="10" fill="#e6f0fc" stroke="#255F98" stroke-width="1.8"/>
+<text x="530" y="86.05" font-size="23" fill="#255F98" font-weight="600">学生</text>
+<rect x="148" y="225" width="144" height="64" rx="10" fill="#eff3f7" stroke="#506980" stroke-width="1.8"/>
+<text x="220" y="265.05" font-size="23" fill="#506980" font-weight="600">扩散教师</text>
+<rect x="327" y="226" width="66" height="62" rx="10" fill="#eff3f7" stroke="#506980" stroke-width="1.8"/>
+<text x="360" y="266.1" font-size="26" fill="#506980" font-weight="600">C</text>
+<rect x="445" y="225" width="170" height="64" rx="10" fill="#dbf4ed" stroke="#157562" stroke-width="1.8"/>
+<text x="530" y="265.05" font-size="23" fill="#157562" font-weight="600">目标网络</text>
+<rect x="686" y="46" width="136" height="64" rx="10" fill="#e6f0fc" stroke="#255F98" stroke-width="1.8"/>
+<text x="754" y="86.05" font-size="23" fill="#255F98" font-weight="600">预测图 1</text>
+<rect x="686" y="225" width="136" height="64" rx="10" fill="#dbf4ed" stroke="#157562" stroke-width="1.8"/>
+<text x="754" y="265.05" font-size="23" fill="#157562" font-weight="600">预测图 2</text>
+<rect x="863" y="138" width="96" height="64" rx="10" fill="#fff0df" stroke="#9a501e" stroke-width="1.8"/>
+<text x="911" y="178.05" font-size="23" fill="#9a501e" font-weight="600">损失</text>
+<path d="M90 170 H116 V78 H442" fill="none" stroke="#255F98" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#b)"/>
+<path d="M116 170 V257 H145" fill="none" stroke="#506980" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#i)"/>
+<path d="M292 257 L324 257" fill="none" stroke="#506980" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#i)"/>
+<path d="M393 257 L442 257" fill="none" stroke="#157562" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M615 78 L683 78" fill="none" stroke="#255F98" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#b)"/>
+<path d="M615 257 L683 257" fill="none" stroke="#157562" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M822 78 H911 V135" fill="none" stroke="#255F98" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#b)"/>
+<path d="M822 257 H911 V205" fill="none" stroke="#157562" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M530 110 L530 222" fill="none" stroke="#157562" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#g)" stroke-dasharray="8 6"/>
+<text x="636" y="173.35" font-size="21" fill="#157562" font-weight="500">指数移动平均</text>
+<text x="281" y="61.35" font-size="21" fill="#255F98" font-weight="500">直接预测端点</text>
+<text x="288" y="326.35" font-size="21" fill="#506980" font-weight="500">往低噪声方向走一步</text>
+<text x="756" y="326.35" font-size="21" fill="#157562" font-weight="500">停止梯度</text>
+</g>
+</svg>

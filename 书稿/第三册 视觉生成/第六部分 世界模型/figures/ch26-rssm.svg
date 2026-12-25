@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="500" viewBox="0 0 1300 500" role="img" aria-label="RSSM 的先验与后验">
+<title>RSSM 的先验与后验</title>
+<defs><marker id="m516a80" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 5L0 10Z" fill="#516a80"/></marker><marker id="m172e44" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 5L0 10Z" fill="#172e44"/></marker><marker id="m1d6096" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 5L0 10Z" fill="#1d6096"/></marker><marker id="m087566" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 5L0 10Z" fill="#087566"/></marker><marker id="mb54e22" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 5L0 10Z" fill="#b54e22"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">
+<rect x="25" y="180" width="266" height="132" rx="7" fill="#f2f6f9" stroke="#516a80" stroke-width="2"/>
+<text x="158" y="241" font-size="28" font-weight="600" text-anchor="middle" fill="#516a80">上一时刻</text>
+<text x="158" y="278" font-size="23" font-weight="400" text-anchor="middle" fill="#172e44">记忆、随机状态、动作</text>
+<rect x="393" y="180" width="210" height="132" rx="7" fill="#e6f1f9" stroke="#1d6096" stroke-width="2"/>
+<text x="498" y="241" font-size="28" font-weight="600" text-anchor="middle" fill="#1d6096">更新记忆</text>
+<text x="498" y="278" font-size="23" font-weight="400" text-anchor="middle" fill="#172e44">确定性状态</text>
+<path d="M291 246L389 246" fill="none" stroke="#516a80" stroke-width="3" stroke-linejoin="round"  marker-end="url(#m516a80)"/>
+<rect x="731" y="42" width="200" height="94" rx="7" fill="#fceade" stroke="#b54e22" stroke-width="2"/>
+<text x="831" y="99" font-size="28" font-weight="600" text-anchor="middle" fill="#b54e22">先验分布</text>
+<rect x="731" y="358" width="200" height="94" rx="7" fill="#e1f4ee" stroke="#087566" stroke-width="2"/>
+<text x="831" y="415" font-size="28" font-weight="600" text-anchor="middle" fill="#087566">后验分布</text>
+<path d="M603 246H670V89H727" fill="none" stroke="#1d6096" stroke-width="3" stroke-linejoin="round"  marker-end="url(#m1d6096)"/>
+<path d="M670 246V405H727" fill="none" stroke="#1d6096" stroke-width="3" stroke-linejoin="round"  marker-end="url(#m1d6096)"/>
+<rect x="350" y="361" width="250" height="88" rx="7" fill="#e1f4ee" stroke="#087566" stroke-width="2"/>
+<text x="475" y="415" font-size="28" font-weight="600" text-anchor="middle" fill="#087566">新画面的特征</text>
+<path d="M600 405H647V430H727" fill="none" stroke="#087566" stroke-width="3" stroke-linejoin="round"  marker-end="url(#m087566)"/>
+<rect x="1050" y="42" width="216" height="94" rx="7" fill="#fceade" stroke="#b54e22" stroke-width="2"/>
+<text x="1158" y="84" font-size="28" font-weight="600" text-anchor="middle" fill="#b54e22">采样</text>
+<text x="1158" y="121" font-size="23" font-weight="400" text-anchor="middle" fill="#172e44">模拟未来</text>
+<rect x="1050" y="358" width="216" height="94" rx="7" fill="#e1f4ee" stroke="#087566" stroke-width="2"/>
+<text x="1158" y="400" font-size="28" font-weight="600" text-anchor="middle" fill="#087566">采样</text>
+<text x="1158" y="437" font-size="23" font-weight="400" text-anchor="middle" fill="#172e44">估计当前状态</text>
+<path d="M931 89L1046 89" fill="none" stroke="#b54e22" stroke-width="3" stroke-linejoin="round"  marker-end="url(#mb54e22)"/>
+<path d="M931 405L1046 405" fill="none" stroke="#087566" stroke-width="3" stroke-linejoin="round"  marker-end="url(#m087566)"/>
+<path d="M831 136V354" fill="none" stroke="#516a80" stroke-width="2" stroke-linejoin="round"  marker-end="url(#m516a80)" stroke-dasharray="9 7"/>
+<rect x="734" y="211" width="195" height="57" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="831" y="249" font-size="25" font-weight="400" text-anchor="middle" fill="#516a80">KL 约束</text>
+<text x="1158" y="232" font-size="24" font-weight="400" text-anchor="middle" fill="#516a80">选用一条路径</text>
+<text x="1158" y="268" font-size="24" font-weight="400" text-anchor="middle" fill="#516a80">进入下一时间步</text>
+</g></svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="570" viewBox="0 0 1300 570" role="img" aria-label="World Models 的视觉、记忆和控制器">
+<title>World Models 的视觉、记忆和控制器</title>
+<defs><marker id="m516a80" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 5L0 10Z" fill="#516a80"/></marker><marker id="m172e44" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 5L0 10Z" fill="#172e44"/></marker><marker id="m1d6096" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 5L0 10Z" fill="#1d6096"/></marker><marker id="m087566" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 5L0 10Z" fill="#087566"/></marker><marker id="mb54e22" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 5L0 10Z" fill="#b54e22"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">
+<rect x="30" y="148" width="198" height="100" rx="7" fill="#f2f6f9" stroke="#516a80" stroke-width="2"/>
+<text x="129" y="193" font-size="28" font-weight="600" text-anchor="middle" fill="#516a80">当前画面</text>
+<text x="129" y="230" font-size="23" font-weight="400" text-anchor="middle" fill="#172e44">64 × 64 × 3</text>
+<rect x="312" y="148" width="210" height="100" rx="7" fill="#e6f1f9" stroke="#1d6096" stroke-width="2"/>
+<text x="417" y="193" font-size="28" font-weight="600" text-anchor="middle" fill="#1d6096">视觉编码器</text>
+<text x="417" y="230" font-size="23" font-weight="400" text-anchor="middle" fill="#172e44">VAE</text>
+<rect x="607" y="148" width="190" height="100" rx="7" fill="#e6f1f9" stroke="#1d6096" stroke-width="2"/>
+<text x="702" y="193" font-size="28" font-weight="600" text-anchor="middle" fill="#1d6096">当前特征</text>
+<text x="702" y="230" font-size="23" font-weight="400" text-anchor="middle" fill="#172e44">32 维</text>
+<path d="M228 198L308 198" fill="none" stroke="#516a80" stroke-width="3" stroke-linejoin="round"  marker-end="url(#m516a80)"/>
+<path d="M522 198L603 198" fill="none" stroke="#516a80" stroke-width="3" stroke-linejoin="round"  marker-end="url(#m516a80)"/>
+<rect x="974" y="39" width="281" height="98" rx="7" fill="#fceade" stroke="#b54e22" stroke-width="2"/>
+<text x="1114.5" y="83" font-size="28" font-weight="600" text-anchor="middle" fill="#b54e22">控制器</text>
+<text x="1114.5" y="120" font-size="23" font-weight="400" text-anchor="middle" fill="#172e44">选择动作</text>
+<rect x="974" y="269" width="281" height="98" rx="7" fill="#e1f4ee" stroke="#087566" stroke-width="2"/>
+<text x="1114.5" y="313" font-size="28" font-weight="600" text-anchor="middle" fill="#087566">循环网络</text>
+<text x="1114.5" y="350" font-size="23" font-weight="400" text-anchor="middle" fill="#172e44">更新记忆</text>
+<path d="M797 198H851V88H970" fill="none" stroke="#1d6096" stroke-width="3" stroke-linejoin="round"  marker-end="url(#m1d6096)"/>
+<path d="M851 198V318H970" fill="none" stroke="#1d6096" stroke-width="3" stroke-linejoin="round"  marker-end="url(#m1d6096)"/>
+<path d="M1115 137L1115 265" fill="none" stroke="#b54e22" stroke-width="3" stroke-linejoin="round"  marker-end="url(#mb54e22)"/>
+<text x="1141" y="214" font-size="25" font-weight="400" text-anchor="start" fill="#b54e22">动作</text>
+<rect x="606" y="411" width="191" height="84" rx="7" fill="#e1f4ee" stroke="#087566" stroke-width="2"/>
+<text x="701.5" y="463" font-size="28" font-weight="600" text-anchor="middle" fill="#087566">此前记忆</text>
+<path d="M797 453H905V57H970" fill="none" stroke="#087566" stroke-width="3" stroke-linejoin="round"  marker-end="url(#m087566)"/>
+<path d="M905 350H970" fill="none" stroke="#087566" stroke-width="3" stroke-linejoin="round"  marker-end="url(#m087566)"/>
+<rect x="292" y="411" width="240" height="84" rx="7" fill="#e1f4ee" stroke="#087566" stroke-width="2"/>
+<text x="412" y="463" font-size="28" font-weight="600" text-anchor="middle" fill="#087566">下一帧特征分布</text>
+<path d="M1115 367V542H412V499" fill="none" stroke="#087566" stroke-width="3" stroke-linejoin="round"  marker-end="url(#m087566)"/>
+<text x="317" y="337" font-size="27" font-weight="400" text-anchor="middle" fill="#516a80">从历史中估计运动趋势</text>
+<path d="M490 353L602 431" fill="none" stroke="#516a80" stroke-width="2" stroke-linejoin="round"  marker-end="url(#m516a80)" stroke-dasharray="9 7"/>
+</g></svg>

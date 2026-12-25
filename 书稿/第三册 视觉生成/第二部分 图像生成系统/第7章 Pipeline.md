@@ -1,6 +1,6 @@
 # 第 7 章 Pipeline
 
-文生图系统接收文字描述，从随机噪声开始生成图像。文字被编码为条件特征，在采样过程中反复供生成网络读取；网络每次给出预测，调度器据此更新latent，最终由VAE解码为图像。这个完整流程称为Pipeline。
+文生图系统接收文字描述，从随机噪声开始生成图像。文字被编码为条件特征，在采样过程中反复供生成网络读取；网络每次给出预测，调度器据此更新latent，最终由VAE解码为图像。本章梳理完整的生成Pipeline。
 
 文字对生成的影响来自图文配对训练。模型学习描述与画面之间的对应关系，推理时再使用这些关系作出条件预测。CFG通过组合有条件和无条件预测，进一步调整文字条件的影响强度，改变生成结果与描述的贴合程度。
 
@@ -315,10 +315,3 @@ def image_start(vae, source_images, start_time, alpha_bar, scale, shift=0.0):
 误差也沿模块分布：自编码器限制表示和重建，文字配对决定条件学习，生成网络存在预测误差，离散更新又引入数值近似。增加步数只能针对其中一部分，不能解决所有画质问题。第8章将解释连续时间下的采样与求解，第9章再用直接速度回归建立Flow Matching。
 
 本章对应代码还整理在[生成系统.py](../代码/生成系统.py)中。它提供调度、目标转换、CFG与采样函数，接收已有的VAE、文字编码器和生成网络；权重训练与具体骨干由调用方提供。
-
-## 延伸阅读
-
-- Rombach et al. [High-Resolution Image Synthesis with Latent Diffusion Models](https://arxiv.org/abs/2112.10752).
-- Ho and Salimans. [Classifier-Free Diffusion Guidance](https://arxiv.org/abs/2207.12598).
-- Dhariwal and Nichol. [Diffusion Models Beat GANs on Image Synthesis](https://arxiv.org/abs/2105.05233).
-- Meng et al. [SDEdit: Guided Image Synthesis and Editing with Stochastic Differential Equations](https://arxiv.org/abs/2108.01073).

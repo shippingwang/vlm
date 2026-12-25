@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="782" viewBox="0 0 1300 782" role="img" aria-label="Genie 的训练与交互">
+<title>Genie 的训练与交互</title>
+<defs><marker id="m516a80" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 5L0 10Z" fill="#516a80"/></marker><marker id="m172e44" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 5L0 10Z" fill="#172e44"/></marker><marker id="m1d6096" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 5L0 10Z" fill="#1d6096"/></marker><marker id="m087566" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 5L0 10Z" fill="#087566"/></marker><marker id="mb54e22" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 5L0 10Z" fill="#b54e22"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">
+<text x="35" y="53" font-size="29" font-weight="600" text-anchor="start" fill="#172e44">A   从录像中学习</text>
+<path d="M35 76H1260" fill="none" stroke="#cedce5" stroke-width="2" stroke-linejoin="round" />
+<rect x="38" y="116" width="228" height="88" rx="7" fill="#f2f6f9" stroke="#516a80" stroke-width="2"/>
+<text x="152" y="170" font-size="28" font-weight="600" text-anchor="middle" fill="#516a80">录像中的画面</text>
+<rect x="368" y="116" width="227" height="88" rx="7" fill="#e6f1f9" stroke="#1d6096" stroke-width="2"/>
+<text x="481.5" y="170" font-size="28" font-weight="600" text-anchor="middle" fill="#1d6096">视频分词器</text>
+<rect x="714" y="116" width="220" height="88" rx="7" fill="#e6f1f9" stroke="#1d6096" stroke-width="2"/>
+<text x="824" y="170" font-size="28" font-weight="600" text-anchor="middle" fill="#1d6096">历史视觉编号</text>
+<rect x="38" y="269" width="228" height="88" rx="7" fill="#f2f6f9" stroke="#516a80" stroke-width="2"/>
+<text x="152" y="323" font-size="28" font-weight="600" text-anchor="middle" fill="#516a80">含下一帧的录像</text>
+<rect x="368" y="269" width="227" height="88" rx="7" fill="#fceade" stroke="#b54e22" stroke-width="2"/>
+<text x="481.5" y="323" font-size="28" font-weight="600" text-anchor="middle" fill="#b54e22">潜在动作模型</text>
+<rect x="714" y="269" width="220" height="88" rx="7" fill="#fceade" stroke="#b54e22" stroke-width="2"/>
+<text x="824" y="323" font-size="28" font-weight="600" text-anchor="middle" fill="#b54e22">动作向量</text>
+<path d="M266 160L364 160" fill="none" stroke="#516a80" stroke-width="3" stroke-linejoin="round"  marker-end="url(#m516a80)"/>
+<path d="M595 160L710 160" fill="none" stroke="#516a80" stroke-width="3" stroke-linejoin="round"  marker-end="url(#m516a80)"/>
+<path d="M266 313L364 313" fill="none" stroke="#516a80" stroke-width="3" stroke-linejoin="round"  marker-end="url(#m516a80)"/>
+<path d="M595 313L710 313" fill="none" stroke="#516a80" stroke-width="3" stroke-linejoin="round"  marker-end="url(#m516a80)"/>
+<rect x="1046" y="187" width="220" height="98" rx="7" fill="#e1f4ee" stroke="#087566" stroke-width="2"/>
+<text x="1156" y="231" font-size="28" font-weight="600" text-anchor="middle" fill="#087566">动力学模型</text>
+<text x="1156" y="268" font-size="23" font-weight="400" text-anchor="middle" fill="#172e44">预测下一帧编号</text>
+<path d="M934 160H986V214H1042" fill="none" stroke="#1d6096" stroke-width="3" stroke-linejoin="round"  marker-end="url(#m1d6096)"/>
+<path d="M934 313H986V257H1042" fill="none" stroke="#b54e22" stroke-width="3" stroke-linejoin="round"  marker-end="url(#mb54e22)"/>
+<path d="M481 204V235H837" fill="none" stroke="#1d6096" stroke-width="2" stroke-linejoin="round"  marker-end="url(#m1d6096)" stroke-dasharray="9 7"/>
+<text x="854" y="243" font-size="23" font-weight="400" text-anchor="start" fill="#1d6096">目标编号</text>
+<text x="35" y="445" font-size="29" font-weight="600" text-anchor="start" fill="#172e44">B   由用户提供动作</text>
+<path d="M35 468H1260" fill="none" stroke="#cedce5" stroke-width="2" stroke-linejoin="round" />
+<rect x="38" y="507" width="230" height="85" rx="7" fill="#e6f1f9" stroke="#1d6096" stroke-width="2"/>
+<text x="153" y="559.5" font-size="28" font-weight="600" text-anchor="middle" fill="#1d6096">历史视觉编号</text>
+<rect x="38" y="656" width="230" height="85" rx="7" fill="#fceade" stroke="#b54e22" stroke-width="2"/>
+<text x="153" y="708.5" font-size="28" font-weight="600" text-anchor="middle" fill="#b54e22">用户选择编号</text>
+<rect x="343" y="656" width="183" height="85" rx="7" fill="#fceade" stroke="#b54e22" stroke-width="2"/>
+<text x="434.5" y="708.5" font-size="28" font-weight="600" text-anchor="middle" fill="#b54e22">动作码本</text>
+<path d="M268 699L339 699" fill="none" stroke="#516a80" stroke-width="3" stroke-linejoin="round"  marker-end="url(#m516a80)"/>
+<rect x="610" y="567" width="215" height="110" rx="7" fill="#e1f4ee" stroke="#087566" stroke-width="2"/>
+<text x="717.5" y="617" font-size="28" font-weight="600" text-anchor="middle" fill="#087566">动力学模型</text>
+<text x="717.5" y="654" font-size="23" font-weight="400" text-anchor="middle" fill="#172e44">迭代生成</text>
+<rect x="897" y="567" width="172" height="110" rx="7" fill="#e6f1f9" stroke="#1d6096" stroke-width="2"/>
+<text x="983" y="632" font-size="28" font-weight="600" text-anchor="middle" fill="#1d6096">视频解码</text>
+<rect x="1130" y="567" width="140" height="110" rx="7" fill="#f2f6f9" stroke="#516a80" stroke-width="2"/>
+<text x="1200" y="632" font-size="28" font-weight="600" text-anchor="middle" fill="#516a80">新画面</text>
+<path d="M268 548H558V592H606" fill="none" stroke="#1d6096" stroke-width="3" stroke-linejoin="round"  marker-end="url(#m1d6096)"/>
+<path d="M526 699H558V651H606" fill="none" stroke="#b54e22" stroke-width="3" stroke-linejoin="round"  marker-end="url(#mb54e22)"/>
+<path d="M825 622L893 622" fill="none" stroke="#516a80" stroke-width="3" stroke-linejoin="round"  marker-end="url(#m516a80)"/>
+<path d="M1069 622L1126 622" fill="none" stroke="#516a80" stroke-width="3" stroke-linejoin="round"  marker-end="url(#m516a80)"/>
+<path d="M859 622V508H270" fill="none" stroke="#1d6096" stroke-width="2.5" stroke-linejoin="round"  marker-end="url(#m1d6096)" stroke-dasharray="9 7"/>
+<rect x="398" y="484" width="295" height="47" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="545" y="516" font-size="23" font-weight="400" text-anchor="middle" fill="#1d6096">新编号加入历史</text>
+</g></svg>

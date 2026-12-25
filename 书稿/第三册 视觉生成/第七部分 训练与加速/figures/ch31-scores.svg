@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 310" width="1000" height="310" role="img" aria-labelledby="title">
+<title id="title">分布匹配蒸馏中两个分数的估计</title>
+<defs>
+<marker id="i" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#506980"/></marker>
+<marker id="b" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#255F98"/></marker>
+<marker id="g" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#157562"/></marker>
+<marker id="o" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#9a501e"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle">
+<rect x="22" y="119" width="136" height="62" rx="10" fill="#e6f0fc" stroke="#255F98" stroke-width="1.8"/>
+<text x="90" y="157.7" font-size="22" fill="#255F98" font-weight="600">学生生成器</text>
+<rect x="231" y="119" width="148" height="62" rx="10" fill="#eff3f7" stroke="#506980" stroke-width="1.8"/>
+<text x="305" y="158.05" font-size="23" fill="#506980" font-weight="600">带噪图像</text>
+<path d="M158 150 L229 150" fill="none" stroke="#506980" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#i)"/>
+<text x="194" y="131" font-size="20" fill="#506980" font-weight="500">加噪</text>
+<path d="M379 150 H414 V73 H453" fill="none" stroke="#157562" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M414 150 V227 H453" fill="none" stroke="#255F98" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#b)"/>
+<rect x="455" y="42" width="200" height="62" rx="10" fill="#dbf4ed" stroke="#157562" stroke-width="1.8"/>
+<text x="555" y="81.05" font-size="23" fill="#157562" font-weight="600">扩散教师</text>
+<rect x="455" y="196" width="200" height="62" rx="10" fill="#e6f0fc" stroke="#255F98" stroke-width="1.8"/>
+<text x="555" y="234.7" font-size="22" fill="#255F98" font-weight="600">学生分布估计器</text>
+<path d="M655 73 L715 73" fill="none" stroke="#157562" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M655 227 L715 227" fill="none" stroke="#255F98" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#b)"/>
+<rect x="718" y="42" width="140" height="62" rx="10" fill="#dbf4ed" stroke="#157562" stroke-width="1.8"/>
+<text x="788" y="81.05" font-size="23" fill="#157562" font-weight="600">目标分数</text>
+<rect x="718" y="196" width="140" height="62" rx="10" fill="#e6f0fc" stroke="#255F98" stroke-width="1.8"/>
+<text x="788" y="235.05" font-size="23" fill="#255F98" font-weight="600">学生分数</text>
+<path d="M858 73 H930 V116" fill="none" stroke="#157562" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M858 227 H930 V184" fill="none" stroke="#255F98" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#b)"/>
+<rect x="882.5" y="119" width="95" height="62" rx="10" fill="#fff0df" stroke="#9a501e" stroke-width="1.8"/>
+<text x="930" y="158.05" font-size="23" fill="#9a501e" font-weight="600">分数差</text>
+<text x="555" y="148.65" font-size="19" fill="#506980" font-weight="500">本次更新中</text>
+<text x="555" y="174.65" font-size="19" fill="#506980" font-weight="500">两个网络的参数固定</text>
+</g>
+</svg>

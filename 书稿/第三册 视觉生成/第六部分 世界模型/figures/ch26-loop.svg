@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="448" viewBox="0 0 1300 448" role="img" aria-label="赛车环境与控制程序的交互">
+<title>赛车环境与控制程序的交互</title>
+<defs><marker id="m516a80" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 5L0 10Z" fill="#516a80"/></marker><marker id="m172e44" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 5L0 10Z" fill="#172e44"/></marker><marker id="m1d6096" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 5L0 10Z" fill="#1d6096"/></marker><marker id="m087566" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 5L0 10Z" fill="#087566"/></marker><marker id="mb54e22" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 5L0 10Z" fill="#b54e22"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">
+<rect x="40" y="72" width="285" height="106" rx="7" fill="#e6f1f9" stroke="#1d6096" stroke-width="2"/>
+<text x="182.5" y="120" font-size="28" font-weight="600" text-anchor="middle" fill="#1d6096">环境状态</text>
+<text x="182.5" y="157" font-size="23" font-weight="400" text-anchor="middle" fill="#172e44">位置、朝向、速度</text>
+<rect x="507" y="72" width="285" height="106" rx="7" fill="#e6f1f9" stroke="#1d6096" stroke-width="2"/>
+<text x="649.5" y="120" font-size="28" font-weight="600" text-anchor="middle" fill="#1d6096">摄像机观测</text>
+<text x="649.5" y="157" font-size="23" font-weight="400" text-anchor="middle" fill="#172e44">车内视角的画面</text>
+<rect x="972" y="72" width="285" height="106" rx="7" fill="#e1f4ee" stroke="#087566" stroke-width="2"/>
+<text x="1114.5" y="120" font-size="28" font-weight="600" text-anchor="middle" fill="#087566">状态估计</text>
+<text x="1114.5" y="157" font-size="23" font-weight="400" text-anchor="middle" fill="#172e44">结合此前的记忆</text>
+<rect x="972" y="291" width="285" height="106" rx="7" fill="#e1f4ee" stroke="#087566" stroke-width="2"/>
+<text x="1114.5" y="339" font-size="28" font-weight="600" text-anchor="middle" fill="#087566">策略</text>
+<text x="1114.5" y="376" font-size="23" font-weight="400" text-anchor="middle" fill="#172e44">选择控制动作</text>
+<rect x="507" y="291" width="285" height="106" rx="7" fill="#fceade" stroke="#b54e22" stroke-width="2"/>
+<text x="649.5" y="339" font-size="28" font-weight="600" text-anchor="middle" fill="#b54e22">动作</text>
+<text x="649.5" y="376" font-size="23" font-weight="400" text-anchor="middle" fill="#172e44">转向、油门、制动</text>
+<rect x="40" y="291" width="285" height="106" rx="7" fill="#e6f1f9" stroke="#1d6096" stroke-width="2"/>
+<text x="182.5" y="339" font-size="28" font-weight="600" text-anchor="middle" fill="#1d6096">状态转移</text>
+<text x="182.5" y="376" font-size="23" font-weight="400" text-anchor="middle" fill="#172e44">更新车辆运动</text>
+<path d="M325 125L503 125" fill="none" stroke="#516a80" stroke-width="3" stroke-linejoin="round"  marker-end="url(#m516a80)"/>
+<text x="416" y="107" font-size="24" font-weight="400" text-anchor="middle" fill="#516a80">渲染</text>
+<path d="M792 125L968 125" fill="none" stroke="#516a80" stroke-width="3" stroke-linejoin="round"  marker-end="url(#m516a80)"/>
+<path d="M1115 178L1115 287" fill="none" stroke="#516a80" stroke-width="3" stroke-linejoin="round"  marker-end="url(#m516a80)"/>
+<path d="M972 344L796 344" fill="none" stroke="#516a80" stroke-width="3" stroke-linejoin="round"  marker-end="url(#m516a80)"/>
+<path d="M507 344L329 344" fill="none" stroke="#516a80" stroke-width="3" stroke-linejoin="round"  marker-end="url(#m516a80)"/>
+<path d="M183 291L183 182" fill="none" stroke="#516a80" stroke-width="3" stroke-linejoin="round"  marker-end="url(#m516a80)"/>
+<text x="210" y="244" font-size="24" font-weight="400" text-anchor="start" fill="#516a80">下一步</text>
+<text x="650" y="243" font-size="26" font-weight="400" text-anchor="middle" fill="#516a80">智能体只能通过观测了解环境</text>
+</g></svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="600" viewBox="0 0 1300 600" role="img" aria-label="世界模型的代表性工作">
+<title>世界模型的代表性工作</title>
+<defs><marker id="m516a80" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 5L0 10Z" fill="#516a80"/></marker><marker id="m172e44" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 5L0 10Z" fill="#172e44"/></marker><marker id="m1d6096" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 5L0 10Z" fill="#1d6096"/></marker><marker id="m087566" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 5L0 10Z" fill="#087566"/></marker><marker id="mb54e22" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 5L0 10Z" fill="#b54e22"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">
+<path d="M191 42V579" fill="none" stroke="#cedce5" stroke-width="5" stroke-linejoin="round" />
+<text x="125" y="66" font-size="31" font-weight="600" text-anchor="end" fill="#172e44">1990</text>
+<circle cx="191" cy="56" r="13" fill="#1d6096" stroke="white" stroke-width="3"/>
+<text x="245" y="66" font-size="29" font-weight="600" text-anchor="start" fill="#1d6096">Dyna</text>
+<text x="541" y="66" font-size="28" font-weight="400" text-anchor="start" fill="#172e44">真实经验与模型模拟的经验共同用于学习</text>
+<path d="M241 105H1260" fill="none" stroke="#cedce5" stroke-width="1.5" stroke-linejoin="round" />
+<text x="125" y="164" font-size="31" font-weight="600" text-anchor="end" fill="#172e44">2018</text>
+<circle cx="191" cy="154" r="13" fill="#1d6096" stroke="white" stroke-width="3"/>
+<text x="245" y="164" font-size="29" font-weight="600" text-anchor="start" fill="#1d6096">World Models</text>
+<text x="541" y="164" font-size="28" font-weight="400" text-anchor="start" fill="#172e44">将图像压缩成特征，在特征空间预测运动</text>
+<path d="M241 203H1260" fill="none" stroke="#cedce5" stroke-width="1.5" stroke-linejoin="round" />
+<text x="125" y="262" font-size="31" font-weight="600" text-anchor="end" fill="#172e44">2018</text>
+<circle cx="191" cy="252" r="13" fill="#087566" stroke="white" stroke-width="3"/>
+<text x="245" y="262" font-size="29" font-weight="600" text-anchor="start" fill="#087566">PlaNet</text>
+<text x="541" y="262" font-size="28" font-weight="400" text-anchor="start" fill="#172e44">比较多组动作的预计收益，在线选择动作</text>
+<path d="M241 301H1260" fill="none" stroke="#cedce5" stroke-width="1.5" stroke-linejoin="round" />
+<text x="125" y="360" font-size="31" font-weight="600" text-anchor="end" fill="#172e44">2019</text>
+<circle cx="191" cy="350" r="13" fill="#087566" stroke="white" stroke-width="3"/>
+<text x="245" y="360" font-size="29" font-weight="600" text-anchor="start" fill="#087566">Dreamer</text>
+<text x="541" y="360" font-size="28" font-weight="400" text-anchor="start" fill="#172e44">用模型生成的轨迹训练策略网络</text>
+<path d="M241 399H1260" fill="none" stroke="#cedce5" stroke-width="1.5" stroke-linejoin="round" />
+<text x="125" y="458" font-size="31" font-weight="600" text-anchor="end" fill="#172e44">2024</text>
+<circle cx="191" cy="448" r="13" fill="#b54e22" stroke="white" stroke-width="3"/>
+<text x="245" y="458" font-size="29" font-weight="600" text-anchor="start" fill="#b54e22">Genie</text>
+<text x="541" y="458" font-size="28" font-weight="400" text-anchor="start" fill="#172e44">从录像学习潜在动作，生成可交互的画面</text>
+<path d="M241 497H1260" fill="none" stroke="#cedce5" stroke-width="1.5" stroke-linejoin="round" />
+<text x="125" y="556" font-size="31" font-weight="600" text-anchor="end" fill="#172e44">2025</text>
+<circle cx="191" cy="546" r="13" fill="#b54e22" stroke="white" stroke-width="3"/>
+<text x="245" y="556" font-size="29" font-weight="600" text-anchor="start" fill="#b54e22">V-JEPA 2-AC</text>
+<text x="541" y="556" font-size="28" font-weight="400" text-anchor="start" fill="#172e44">预测机器人动作的结果，按目标图像规划</text>
+</g></svg>
