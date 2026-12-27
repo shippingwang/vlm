@@ -144,29 +144,33 @@ nav:
     - "第 18 章 风格与场景生成": 03-generation/21.md
     - "第 19 章 图像训练数据": 03-generation/22.md
     - "第 20 章 现代图像生成模型": 03-generation/23.md
-    - "第 21 章 图像生成系统实战": 03-generation/24.md
-    - "第四部分 自回归与并行生成": 03-generation/25.md
-    - "第 22 章 图像自回归": 03-generation/26.md
-    - "第 23 章 并行生成": 03-generation/27.md
-    - "第 24 章 统一模型": 03-generation/28.md
-    - "第五部分 视频生成": 03-generation/29.md
-    - "第 25 章 视频表示": 03-generation/30.md
-    - "第 26 章 视频模型": 03-generation/31.md
-    - "第 27 章 运动控制": 03-generation/32.md
-    - "第 28 章 长视频": 03-generation/33.md
-    - "第 29 章 多镜头设计": 03-generation/34.md
-    - "第 30 章 音视频": 03-generation/35.md
-    - "第 31 章 视频编辑": 03-generation/36.md
-    - "第 32 章 视频数据": 03-generation/37.md
-    - "第 33 章 现代视频生成模型": 03-generation/38.md
-    - "第六部分 世界模型": 03-generation/39.md
-    - "第 34 章 世界模型与交互式生成": 03-generation/40.md
-    - "第 35 章 JEPA 与动作规划": 03-generation/41.md
-    - "第七部分 训练与加速": 03-generation/42.md
-    - "第 36 章 生成模型的训练": 03-generation/43.md
-    - "第 37 章 少步生成与蒸馏": 03-generation/44.md
-    - "第 38 章 一致性模型": 03-generation/45.md
-    - "第 39 章 分布蒸馏": 03-generation/46.md
-    - "第 40 章 生成质量评测": 03-generation/47.md
-    - "第 41 章 推理优化": 03-generation/48.md
+    - "专题一　图像生成模型架构解析": 03-generation/24.md
+    - "第 21 章 图像生成系统实战": 03-generation/25.md
+    - "第四部分 自回归与并行生成": 03-generation/26.md
+    - "第 22 章 图像自回归": 03-generation/27.md
+    - "第 23 章 并行生成": 03-generation/28.md
+    - "第 24 章 统一多模态模型": 03-generation/29.md
+    - "第五部分 视频生成": 03-generation/30.md
+    - "第 25 章 视频表示": 03-generation/31.md
+    - "第 26 章 视频模型": 03-generation/32.md
+    - "第 27 章 运动控制": 03-generation/33.md
+    - "第 28 章 长视频": 03-generation/34.md
+    - "第 29 章 多镜头设计": 03-generation/35.md
+    - "第 30 章 音视频": 03-generation/36.md
+    - "第 31 章 视频编辑": 03-generation/37.md
+    - "第 32 章 视频数据": 03-generation/38.md
+    - "第 33 章 现代视频生成模型": 03-generation/39.md
+    - "专题二　视频生成模型架构解析": 03-generation/40.md
+    - "第六部分 世界模型": 03-generation/41.md
+    - "第 34 章 世界模型与交互式生成": 03-generation/42.md
+    - "第 35 章 JEPA 与动作规划": 03-generation/43.md
+    - "第七部分 训练与加速": 03-generation/44.md
+    - "第 36 章 生成模型的训练": 03-generation/45.md
+    - "第 37 章 少步生成与蒸馏": 03-generation/46.md
+    - "第 38 章 一致性模型": 03-generation/47.md
+    - "第 39 章 分布蒸馏": 03-generation/48.md
+    - "第 40 章 生成质量评测": 03-generation/49.md
+    - "第 41 章 推理优化": 03-generation/50.md
+    - "附录":
+      - "生成技术与业务覆盖": 03-generation/51.md
 # END_NAV

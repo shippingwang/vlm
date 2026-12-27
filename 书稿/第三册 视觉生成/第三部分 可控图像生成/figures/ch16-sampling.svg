@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="490" viewBox="0 0 1120 490"><rect width="100%" height="100%" fill="#f7f8f5"/><g font-family="Noto Sans CJK SC,Microsoft YaHei,PingFang SC,sans-serif" fill="#172f41"><rect x="42" y="24" width="486" height="442" rx="14" fill="white" stroke="#c6d4d7" stroke-width="1"/>
+<text x="285" y="67" fill="#172f41" font-weight="650" text-anchor="middle" font-size="26">候选甲</text>
+<text x="135" y="112" fill="#446073" font-weight="400" text-anchor="middle" font-size="24">x₁</text>
+<rect x="86" y="130" width="98" height="68" rx="0" fill="#3d4b56" stroke="none" stroke-width="1"/>
+<text x="135" y="173" fill="white" font-weight="600" text-anchor="middle" font-size="24">0.2</text>
+<text x="235" y="112" fill="#446073" font-weight="400" text-anchor="middle" font-size="24">x₂</text>
+<rect x="186" y="130" width="98" height="68" rx="0" fill="#dce3e5" stroke="none" stroke-width="1"/>
+<text x="235" y="173" fill="#172f41" font-weight="600" text-anchor="middle" font-size="24">0.8</text>
+<text x="335" y="112" fill="#446073" font-weight="400" text-anchor="middle" font-size="24">x₃</text>
+<rect x="286" y="130" width="98" height="68" rx="0" fill="#dce3e5" stroke="none" stroke-width="1"/>
+<text x="335" y="173" fill="#172f41" font-weight="600" text-anchor="middle" font-size="24">0.8</text>
+<text x="435" y="112" fill="#446073" font-weight="400" text-anchor="middle" font-size="24">x₄</text>
+<rect x="386" y="130" width="98" height="68" rx="0" fill="#3d4b56" stroke="none" stroke-width="1"/>
+<text x="435" y="173" fill="white" font-weight="600" text-anchor="middle" font-size="24">0.2</text>
+<rect x="86" y="219" width="198" height="47" rx="4" fill="#e0efea" stroke="#096d67" stroke-width="1"/>
+<text x="185" y="251" fill="#096d67" font-weight="600" text-anchor="middle" font-size="23">0.5</text>
+<path d="M85 201L85 217" stroke="#096d67" stroke-width="2"/><path d="M285 201L285 217" stroke="#096d67" stroke-width="2"/><rect x="286" y="219" width="198" height="47" rx="4" fill="#e0efea" stroke="#096d67" stroke-width="1"/>
+<text x="385" y="251" fill="#096d67" font-weight="600" text-anchor="middle" font-size="23">0.5</text>
+<path d="M285 201L285 217" stroke="#096d67" stroke-width="2"/><path d="M485 201L485 217" stroke="#096d67" stroke-width="2"/><text x="285" y="302" fill="#096d67" font-weight="400" text-anchor="middle" font-size="21">第一帧的两次观测</text>
+<rect x="186" y="340" width="198" height="47" rx="4" fill="#f9ecdf" stroke="#a43e21" stroke-width="1"/>
+<text x="285" y="372" fill="#a43e21" font-weight="600" text-anchor="middle" font-size="23">0.8</text>
+<text x="285" y="427" fill="#a43e21" font-weight="400" text-anchor="middle" font-size="20">第二帧取中间两个像素的平均值</text>
+<rect x="591" y="24" width="486" height="442" rx="14" fill="white" stroke="#c6d4d7" stroke-width="1"/>
+<text x="834" y="67" fill="#172f41" font-weight="650" text-anchor="middle" font-size="26">候选乙</text>
+<text x="684" y="112" fill="#446073" font-weight="400" text-anchor="middle" font-size="24">x₁</text>
+<rect x="635" y="130" width="98" height="68" rx="0" fill="#dce3e5" stroke="none" stroke-width="1"/>
+<text x="684" y="173" fill="#172f41" font-weight="600" text-anchor="middle" font-size="24">0.8</text>
+<text x="784" y="112" fill="#446073" font-weight="400" text-anchor="middle" font-size="24">x₂</text>
+<rect x="735" y="130" width="98" height="68" rx="0" fill="#3d4b56" stroke="none" stroke-width="1"/>
+<text x="784" y="173" fill="white" font-weight="600" text-anchor="middle" font-size="24">0.2</text>
+<text x="884" y="112" fill="#446073" font-weight="400" text-anchor="middle" font-size="24">x₃</text>
+<rect x="835" y="130" width="98" height="68" rx="0" fill="#3d4b56" stroke="none" stroke-width="1"/>
+<text x="884" y="173" fill="white" font-weight="600" text-anchor="middle" font-size="24">0.2</text>
+<text x="984" y="112" fill="#446073" font-weight="400" text-anchor="middle" font-size="24">x₄</text>
+<rect x="935" y="130" width="98" height="68" rx="0" fill="#dce3e5" stroke="none" stroke-width="1"/>
+<text x="984" y="173" fill="#172f41" font-weight="600" text-anchor="middle" font-size="24">0.8</text>
+<rect x="635" y="219" width="198" height="47" rx="4" fill="#e0efea" stroke="#096d67" stroke-width="1"/>
+<text x="734" y="251" fill="#096d67" font-weight="600" text-anchor="middle" font-size="23">0.5</text>
+<path d="M634 201L634 217" stroke="#096d67" stroke-width="2"/><path d="M834 201L834 217" stroke="#096d67" stroke-width="2"/><rect x="835" y="219" width="198" height="47" rx="4" fill="#e0efea" stroke="#096d67" stroke-width="1"/>
+<text x="934" y="251" fill="#096d67" font-weight="600" text-anchor="middle" font-size="23">0.5</text>
+<path d="M834 201L834 217" stroke="#096d67" stroke-width="2"/><path d="M1034 201L1034 217" stroke="#096d67" stroke-width="2"/><text x="834" y="302" fill="#096d67" font-weight="400" text-anchor="middle" font-size="21">第一帧的两次观测</text>
+<rect x="735" y="340" width="198" height="47" rx="4" fill="#f9ecdf" stroke="#a43e21" stroke-width="1"/>
+<text x="834" y="372" fill="#a43e21" font-weight="600" text-anchor="middle" font-size="23">0.2</text>
+<text x="834" y="427" fill="#a43e21" font-weight="400" text-anchor="middle" font-size="20">第二帧取中间两个像素的平均值</text>
+</g></svg>

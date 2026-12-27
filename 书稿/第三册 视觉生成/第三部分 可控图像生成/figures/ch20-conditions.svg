@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="524" viewBox="0 0 1120 524"><rect width="100%" height="100%" fill="#f7f8f5"/><g font-family="Noto Sans CJK SC,Microsoft YaHei,PingFang SC,sans-serif" fill="#172f41"><text x="48" y="48" fill="#172f41" font-weight="700" text-anchor="start" font-size="28">FLUX.1 Fill</text>
+<text x="48" y="88" fill="#446073" font-weight="400" text-anchor="start" font-size="23">同一位置的条件沿通道拼接</text>
+<text x="474.0" y="99" fill="#096d67" font-weight="400" text-anchor="middle" font-size="21">带噪图</text>
+<rect x="413" y="115" width="119" height="87" rx="5" fill="#096d67" stroke="none" stroke-width="1"/>
+<text x="472.5" y="168" fill="white" font-weight="650" text-anchor="middle" font-size="26">64</text>
+<text x="596.0" y="99" fill="#33628a" font-weight="400" text-anchor="middle" font-size="21">原图条件</text>
+<rect x="535" y="115" width="119" height="87" rx="5" fill="#33628a" stroke="none" stroke-width="1"/>
+<text x="594.5" y="168" fill="white" font-weight="650" text-anchor="middle" font-size="26">64</text>
+<text x="864.0" y="99" fill="#a43e21" font-weight="400" text-anchor="middle" font-size="21">掩码</text>
+<rect x="657" y="115" width="411" height="87" rx="5" fill="#a43e21" stroke="none" stroke-width="1"/>
+<text x="862.5" y="168" fill="white" font-weight="650" text-anchor="middle" font-size="26">256</text>
+<text x="50" y="152" fill="#172f41" font-weight="600" text-anchor="start" font-size="24">4096 个图像位置</text>
+<text x="50" y="191" fill="#446073" font-weight="400" text-anchor="start" font-size="23">每个位置 384 个数</text>
+<text x="740" y="238" fill="#446073" font-weight="400" text-anchor="middle" font-size="20">图中画出一个位置的输入向量</text>
+<path d="M46 266L1074 266" stroke="#c6d4d7" stroke-width="2"/><text x="48" y="315" fill="#172f41" font-weight="700" text-anchor="start" font-size="28">FLUX.1 Kontext</text>
+<text x="48" y="355" fill="#446073" font-weight="400" text-anchor="start" font-size="23">两张图沿序列拼接</text>
+<text x="675.0" y="361" fill="#096d67" font-weight="400" text-anchor="middle" font-size="21">带噪海报</text>
+<rect x="413" y="377" width="521" height="77" rx="5" fill="#096d67" stroke="none" stroke-width="1"/>
+<text x="673.5" y="425" fill="white" font-weight="650" text-anchor="middle" font-size="25">4096</text>
+<text x="1004.0" y="361" fill="#33628a" font-weight="400" text-anchor="middle" font-size="21">商品照</text>
+<rect x="937" y="377" width="131" height="77" rx="5" fill="#33628a" stroke="none" stroke-width="1"/>
+<text x="1002.5" y="425" fill="white" font-weight="650" text-anchor="middle" font-size="25">1024</text>
+<text x="50" y="414" fill="#172f41" font-weight="600" text-anchor="start" font-size="24">5120 个图像位置</text>
+<text x="50" y="452" fill="#446073" font-weight="400" text-anchor="start" font-size="23">每个位置 64 个数</text>
+<text x="740" y="493" fill="#446073" font-weight="400" text-anchor="middle" font-size="20">图中画出两段图像序列的位置数</text>
+</g></svg>
